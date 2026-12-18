@@ -1,6 +1,6 @@
 # Development Instructions
 
-> Last updated: 2026-11-13
+> Last updated: 2026-12-18
 > This file is regenerated during specs generation. Keep inventory updates in version control and restore any manual edits after regeneration.
 
 ## Active Configuration

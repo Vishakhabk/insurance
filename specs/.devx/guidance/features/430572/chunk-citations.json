@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "featureId": 430572,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "ca19df5b1d6"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c2d6624b158"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "cc06c02d57e"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c0d82706c10"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c0d82706c10"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c6d29d38508"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "cd2129d4a6a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/harness/harness-intent.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c47e4c5127a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "cb51710c103"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/harness/testing-with-the-harness.md"
+      ]
+    }
+  ]
+}

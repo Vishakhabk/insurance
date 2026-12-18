@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "featureId": 430582,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c198bd30c5e"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c198bd30c5e"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c42c320aebb"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c9971b64a23"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c954a04d99c"
+      ],
+      "paths": [
+        "products/cash-intelligence/domain/page-and-widget-catalog.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "cd31810e172"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "ca53479b6ed"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "ca53479b6ed"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "ca53479b6ed"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "ca53479b6ed"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "ca53479b6ed"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c5d3d73707f"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "c5d3d73707f"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-usage.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "cda3241606e"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c0245eae572"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/configuration-and-rules.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "ca81c850f8b"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "ca81c850f8b"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "ca81c850f8b"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "cf575cc7090"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-021",
+      "kind": "row",
+      "chunkIds": [
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-022",
+      "kind": "row",
+      "chunkIds": [
+        "c4dfbf2d96f"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-023",
+      "kind": "row",
+      "chunkIds": [
+        "ccbca09bd9f"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/requirements-index.md"
+      ]
+    },
+    {
+      "id": "GR-024",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-025",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-026",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-027",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-028",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-029",
+      "kind": "row",
+      "chunkIds": [
+        "cbfa129f66c"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-030",
+      "kind": "row",
+      "chunkIds": [
+        "cbfa129f66c"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-031",
+      "kind": "row",
+      "chunkIds": [
+        "cbfa129f66c"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-032",
+      "kind": "row",
+      "chunkIds": [
+        "cd9be644f61"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-033",
+      "kind": "row",
+      "chunkIds": [
+        "cd9be644f61"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-034",
+      "kind": "row",
+      "chunkIds": [
+        "c6b45c93ffe"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-035",
+      "kind": "row",
+      "chunkIds": [
+        "cff0f877cbb"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-036",
+      "kind": "row",
+      "chunkIds": [
+        "cff0f877cbb"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-037",
+      "kind": "row",
+      "chunkIds": [
+        "cff0f877cbb"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-038",
+      "kind": "row",
+      "chunkIds": [
+        "cff0f877cbb"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "ca81c850f8b"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "cf575cc7090",
+        "ca81c850f8b"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md",
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    }
+  ]
+}

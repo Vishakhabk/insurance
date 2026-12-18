@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "featureId": 430108,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c269f581b84"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c99353be131"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c99353be131"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c99353be131"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c269f581b84"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "cbde44117b1"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c6fd2041d62"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c6fd2041d62"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c6fd2041d62"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c6fd2041d62"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c5134f84515"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c5134f84515"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "c5134f84515"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c5134f84515"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c6fd2041d62"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c1a2d4045d5"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/data-processing-flow.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "ce31c793aa6"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    }
+  ]
+}

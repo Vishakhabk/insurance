@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "featureId": 430575,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c3f63b21d87"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/code-repo-baseline.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "cd71dd07e01"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/code-repo-baseline.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c0c39cbefb6"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/code-repo-baseline.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c0d82706c10"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c0d82706c10"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/05-delivery/delivery-model-and-gates.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c5610618e99"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c5f81b67c19"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md"
+      ]
+    }
+  ]
+}

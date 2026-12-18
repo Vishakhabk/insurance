@@ -1,7 +1,7 @@
 {
-  "name": "demointern-mcp-server",
+  "name": "astra-mcp-server",
   "version": "1.0.0",
-  "description": "Astra MCP server for DemoIntern specs",
+  "description": "Astra MCP server for Astra specs",
   "type": "module",
   "main": "server.js",
   "scripts": {
