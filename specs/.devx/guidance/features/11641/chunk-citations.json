@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "featureId": 11641,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c8aca235218"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "cc56521bb4b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/requirements-index.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c3d954d1673"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/04-data-ai/conceptual-data-dictionary.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c3d954d1673"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/04-data-ai/conceptual-data-dictionary.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c4a7df0e014"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c4a7df0e014"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c45c966d727"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/06-quality-security/access-control-and-security-relevant-requirements.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c1f7d7e87d0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "ca8bfb5b0ff"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c9c929cd804"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "cf665dfba34"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "cbf68212f01"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/audit-and-security.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "c16ad8157cf"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/audit-and-security.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c58650d5f09"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/crossroads-platform-fit.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c786691deed"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-ui-layer.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c5ce7e65ba8"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "c5e9d64ed6d"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "c5e9d64ed6d"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md"
+      ]
+    },
+    {
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "c5e9d64ed6d"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "c8075399a73"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-021",
+      "kind": "row",
+      "chunkIds": [
+        "c8075399a73"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-022",
+      "kind": "row",
+      "chunkIds": [
+        "c8075399a73"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-023",
+      "kind": "row",
+      "chunkIds": [
+        "c7b99e746ce"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-024",
+      "kind": "row",
+      "chunkIds": [
+        "c0631bca329"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "GR-025",
+      "kind": "row",
+      "chunkIds": [
+        "c0631bca329"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "GR-026",
+      "kind": "row",
+      "chunkIds": [
+        "c0631bca329"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "GR-027",
+      "kind": "row",
+      "chunkIds": [
+        "c0631bca329"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "GR-028",
+      "kind": "row",
+      "chunkIds": [
+        "c0dcec9a592"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "c1fe7823eb0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "c1fe7823eb0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "featureId": 11676,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c304353bd78"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c445436740f"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c445436740f"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c45c966d727"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/06-quality-security/access-control-and-security-relevant-requirements.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c6ef5cc3ba5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c6ef5cc3ba5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c6ef5cc3ba5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "ce6be2c778b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "ce6be2c778b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c6ef5cc3ba5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c6ef5cc3ba5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c1f7d7e87d0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "cba620f0d1a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c6a1ac07574"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c6a1ac07574"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c6a1ac07574"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "cc6fa6776e2"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "cda739baf40"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "cda739baf40"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "c098c67aa65"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/testing-with-the-harness.md"
+      ]
+    },
+    {
+      "id": "GR-021",
+      "kind": "row",
+      "chunkIds": [
+        "c5b2409d5de"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "c2e899271ee"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "c1fe7823eb0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    }
+  ]
+}

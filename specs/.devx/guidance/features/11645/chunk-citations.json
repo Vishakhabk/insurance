@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "featureId": 11645,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c7c576fa4e8"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c269193e9b7"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c4889c6164b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "cf541f3893a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "cfb753cf909"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c16a977b378"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-availability.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c445a461f50"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c0631bca329"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c838fc72b2b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/global/03-engineering-architecture/prism-naming-and-casing.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "ccc6616c3c5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "ccc6616c3c5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "cf665dfba34"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "cf17b3441a0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "cf17b3441a0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c959a15e2ba"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c959a15e2ba"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "c959a15e2ba"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "c959a15e2ba"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "cf764af3136"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md"
+      ]
+    }
+  ]
+}

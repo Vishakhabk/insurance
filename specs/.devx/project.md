@@ -1,9 +1,9 @@
-# Astra
+# awsqa181226
 
 > Auto-generated project context for AI-assisted development.
 > Last updated: 2026-12-18
 
-**Organization:** https://kinective-io.atlassian.net
+**Organization:** https://test-jira-yk.atlassian.net
 
 ## Development Methodology
 
@@ -14,35 +14,41 @@ Every feature has:
 - `requirements.md` — Implementation acceptance checklist
 - `prompt.md` — Ready-to-use implementation prompt
 
-## Features (27)
+## Features (33)
 
-- **[ASTRA-5730] Verify a model A to model B selection change replaces DEV-1001's current split with model B's run rows** (1 user stories)
-- **[ASTRA-5730] Verify a TEN-A selection change rebuilds only TEN-A's split and leaves TEN-B's device_forecast_denom_current rows unchanged** (1 user stories)
-- **E2E-001: Model selection change from A to B rebuilds the device's current denomination split from model B's run, with no gap, no staleness removal, tenant isolation and accessible display** (1 user stories)
-- **As a release approver, I want production readiness decided only on agreed acceptance evidence and accountable approval so that neither a BRD nor generated code alone is treated as proof of readiness** (1 user stories)
-- **As a delivery lead, I want every artifact that cannot be produced in the current generation step identified as a gap with a specific downstream handoff so that nothing is claimed to exist that does not** (1 user stories)
-- **Verify readiness decisions are gated on agreed evidence and accountable approval** (1 user stories)
-- **Verify unproduced artifacts are reported as gaps with specific downstream handoffs** (1 user stories)
-- **Investigate artifact gaps and acceptance evidence needed for the production readiness gate and define downstream handoffs** (1 user stories)
-- **Unsupported claims of BRD completeness or production readiness reach release approval** (1 user stories)
-- **As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance** (1 user stories)
-- **As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device** (1 user stories)
-- **As a cash operations analyst, I want to analyze ATM usage and overstock by scope so that I can target cash reduction and reallocation** (1 user stories)
-- **As a cash operations manager, I want to view branch cash positioning and cash orders by region and branch so that I can focus replenishment and ordering decisions** (1 user stories)
-- **As a device operations user, I want to see TCR device health and usage with uptime and utilization classifications so that I can find imbalances and errors** (1 user stories)
-- **As an Admin, User or Service Provider, I want every page, API, export, job, configuration screen and write restricted to my institution, tenant, location and serviced device models so that I only see and change what my role permits** (1 user stories)
-- **As a user, I want TCR usage health views with scope and date selection so that I can see uptime, utilization, imbalances and errors for the devices I am allowed to view** (1 user stories)
-- **Assess existing, integration and new-work dependencies and source-supported integrations for Cash Intelligence** (1 user stories)
-- **Unsupported completeness or production-readiness claims and unverified Cash Intelligence dependencies and integrations** (1 user stories)
-- **Enforce fail-closed, role- and scope-restricted access control for Admin, User and Service Provider across pages, APIs, exports, jobs, configuration and writes** (1 user stories)
-- **As a platform operator, I want Cash Intelligence to ingest source data from Cash Optimizer/EJ and iQ so that every page is built on current, trustworthy data** (1 user stories)
-- **As a user, I want to see cash and device data scoped to my region, branch or device so that I only see what I am entitled to** (1 user stories)
-- **As a cash manager, I want to review historical end-of-day balances and replenishment so that I can understand cash movement over time** (1 user stories)
-- **As an analyst, I want to analyse ATM usage and overstock so that I can spot hotspots, outliers and excess cash** (1 user stories)
-- **As an operations user, I want to see TCR/TCD device health and branch cash positioning so that I can act on downtime and cash imbalances** (1 user stories)
-- **As a signed-in user, I want to authenticate and select my tenant through the identity platform so that I reach only my institution's Cash Intelligence data** (1 user stories)
-- **As a frontend developer, I want approved API and OpenAPI contracts for Cash Intelligence so that the user interface and services integrate against a stable interface** (1 user stories)
-- **As an admin, I want to configure thresholds and receive alerts and exports so that Cash Intelligence reflects my institution's rules** (1 user stories)
+- **As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance** (1 user stories)
+- **As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device** (1 user stories)
+- **As a cash operations user, I want each dashboard widget to open its detail page so that I can drill into the underlying figures** (1 user stories)
+- **As a cash operations user, I want the Historical EOD inventory widget to open the Historical EOD inventory detail page at /historical so that I can drill into end-of-day balance trends** (1 user stories)
+- **As a cash operations user, I want the ATM cash replenish history widget to open its detail page at /replenish-history so that I can review replenishment history for my ATMs** (1 user stories)
+- **As a cash operations user, I want the Cash order management widget to open its detail page at /forecasting so that I can manage cash orders** (1 user stories)
+- **As an analyst, I want the Overstock analysis widget to open its detail page at /overstock so that I can analyze excess cash** (1 user stories)
+- **As a service coordinator, I want the TCR device health widget to open its detail page at /health so that I can review device health and log service records** (1 user stories)
+- **As a cash operations user, I want the Device usage widget to open its detail page at /usage so that I can review how devices are used** (1 user stories)
+- **As a cash operations user, I want the Current device inventory widget to show total cash across all devices so that I can see overall cash position at a glance** (1 user stories)
+- **As a cash operations user, I want the Current device inventory widget to list the top 3 devices by cash on hand so that I can see where most cash is held** (1 user stories)
+- **As a cash operations user, I want the Historical EOD inventory widget to chart end-of-day cash by region over the last 10 days so that I can see regional trends** (1 user stories)
+- **As a cash operations user, I want the ATM cash replenish history widget to show flagged ATM count and unscheduled order cost for the last 90 days so that I can spot costly replenishment patterns** (1 user stories)
+- **As a cash operations user, I want the ATM cash replenish history widget to list the top 3 flagged ATMs so that I can see which machines drive unscheduled orders** (1 user stories)
+- **As a cash operations user, I want the Cash order management widget to list ATMs that need loading so that I can order cash before they run empty** (1 user stories)
+- **As a cash operations user, I want the Cash order management widget to list ATMs whose bill acceptor is nearly full so that I can schedule emptying** (1 user stories)
+- **As an analyst, I want the Overstock analysis widget to show total cash overage and flagged device count so that I can size the excess cash problem** (1 user stories)
+- **As an analyst, I want the Overstock analysis widget to list the 3 worst average discrepancies so that I can target the most overstocked devices** (1 user stories)
+- **As a service coordinator, I want the TCR device health widget to show Downtime, Maintenance and Proactive counts so that I can see service workload at a glance** (1 user stories)
+- **As a service coordinator, I want the TCR device health widget to list the TCR devices with the longest current downtime so that I can prioritise service** (1 user stories)
+- **As a cash operations user, I want a denomination stacked bar chart on the Current Device Inventory page so that I can see the dollar breakdown of cash by denomination** (1 user stories)
+- **As a cash operations user, I want a tooltip on denomination chart bars so that I can read exact dollar values per denomination and the bar total** (1 user stories)
+- **As a cash operations user, I want a Device Type selector on the Current Device Inventory page so that I can focus on ATMs, TCRs or both at every drill level** (1 user stories)
+- **As a cash operations user, I want Coin Dispenser inventory rolled into its linked TCR so that I see one entry per TCR with its full cash position** (1 user stories)
+- **As a cash operations user, I want to search the Current Device Inventory by name so that I can quickly find a region, branch or device** (1 user stories)
+- **As an Admin, I want to open every analytics page in My institution and the Admin section without branch or site restriction so that I can oversee cash operations across the whole institution** (1 user stories)
+- **As a User, I want to view all My institution analytics pages scoped to my assigned branches and sites so that I only see cash data for the locations I am responsible for** (1 user stories)
+- **As an Admin, I want every Settings change checked against my Admin role and recorded with my identity so that configuration changes are authorised and traceable** (1 user stories)
+- **As an Admin, I want roles and branch or site access to be held and managed in Cash Intelligence so that access is controlled consistently regardless of the sign-in provider's role claims** (1 user stories)
+- **As a signed-in user, I want to see my initials avatar, name and role chip at the top of my Profile page so that I can confirm which account I am using** (1 user stories)
+- **As a signed-in user, I want to view my Email, Phone and Role as read-only fields on my Profile page so that I can check my account details without changing them** (1 user stories)
+- **As a signed-in user, I want to see which branches and sites I have access to on my Profile page so that I understand the scope of data I can view** (1 user stories)
+- **As a cash operations user, I want a TCR with a linked Coin Dispenser to show '(+ coins)' after its device label so that I can tell at a glance that its figures include coin** (1 user stories)
 
 ## Getting Started
 

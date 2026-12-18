@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "featureId": 11642,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c885c89d4fd"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c885c89d4fd"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c885c89d4fd"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "cc56521bb4b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/requirements-index.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c304353bd78"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "cf665dfba34"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c8c470568f5"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/scope-and-boundaries.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c1f7d7e87d0"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c016410cbea"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/data/device-health.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "cf44a13b42a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "cf44a13b42a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "cf44a13b42a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "c5a956233cb"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/data/device-health.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c0e06af3c9a"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c1e010e2dad"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/strategy/product-overview.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c979dd2094c"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "c1734fa9117"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "c20a8b3ca96"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "c20a8b3ca96"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "c20a8b3ca96"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-021",
+      "kind": "row",
+      "chunkIds": [
+        "c9f5b14fe7d"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/default-threshold-settings.md"
+      ]
+    },
+    {
+      "id": "GR-022",
+      "kind": "row",
+      "chunkIds": [
+        "c364fd0f7e8"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/default-threshold-settings.md"
+      ]
+    },
+    {
+      "id": "GR-023",
+      "kind": "row",
+      "chunkIds": [
+        "c1e6e45ac34"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md"
+      ]
+    },
+    {
+      "id": "GR-024",
+      "kind": "row",
+      "chunkIds": [
+        "c0c61cb0717"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md"
+      ]
+    },
+    {
+      "id": "GR-025",
+      "kind": "row",
+      "chunkIds": [
+        "cba32996774"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md"
+      ]
+    },
+    {
+      "id": "GR-026",
+      "kind": "row",
+      "chunkIds": [
+        "c59340d6f27"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md"
+      ]
+    },
+    {
+      "id": "GR-027",
+      "kind": "row",
+      "chunkIds": [
+        "c106d28e81b"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-028",
+      "kind": "row",
+      "chunkIds": [
+        "c8aca235218"
+      ],
+      "paths": [
+        "cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "name": "astra-mcp-server",
+  "name": "awsqa181226-mcp-server",
   "version": "1.0.0",
-  "description": "Astra MCP server for Astra specs",
+  "description": "Astra MCP server for awsqa181226 specs",
   "type": "module",
   "main": "server.js",
   "scripts": {

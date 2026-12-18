@@ -1,195 +1,237 @@
 {
   "trackerVersion": 1,
-  "updatedAt": "2026-12-18T15:24:46.321Z",
+  "updatedAt": "2026-12-18T15:50:26.451Z",
   "tasks": {
-    "FEATURE-430106": {
+    "FEATURE-11624": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
+      "featureId": 11624,
+      "slug": "cash-operations-user-dashboard",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11625": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device",
+      "featureId": 11625,
+      "slug": "cash-operations-user-dashboard-f-11625",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11626": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a cash operations user, I want each dashboard widget to open its detail page so that I can drill into the underlying figures",
+      "featureId": 11626,
+      "slug": "cash-operations-user-each",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11627": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a cash operations user, I want the Historical EOD inventory widget to open the Historical EOD inventory detail page at /historical so that I can drill into end-of-day balance trends",
+      "featureId": 11627,
+      "slug": "cash-operations-user-historical",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11628": {
       "status": "PENDING",
-      "title": "[ASTRA-5730] Verify a model A to model B selection change replaces DEV-1001's current split with model B's run rows",
-      "featureId": 430106,
-      "slug": "astra-5730-verify-model",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the ATM cash replenish history widget to open its detail page at /replenish-history so that I can review replenishment history for my ATMs",
+      "featureId": 11628,
+      "slug": "cash-operations-user-atm",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430107": {
+    "FEATURE-11629": {
       "status": "PENDING",
-      "title": "[ASTRA-5730] Verify a TEN-A selection change rebuilds only TEN-A's split and leaves TEN-B's device_forecast_denom_current rows unchanged",
-      "featureId": 430107,
-      "slug": "astra-5730-verify-ten",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Cash order management widget to open its detail page at /forecasting so that I can manage cash orders",
+      "featureId": 11629,
+      "slug": "cash-operations-user-cash",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430108": {
+    "FEATURE-11630": {
       "status": "PENDING",
-      "title": "E2E-001: Model selection change from A to B rebuilds the device's current denomination split from model B's run, with no gap, no staleness removal, tenant isolation and accessible display",
-      "featureId": 430108,
-      "slug": "e2e-001-model-selection",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As an analyst, I want the Overstock analysis widget to open its detail page at /overstock so that I can analyze excess cash",
+      "featureId": 11630,
+      "slug": "analyst-overstock-analysis-widget",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430572": {
+    "FEATURE-11631": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a service coordinator, I want the TCR device health widget to open its detail page at /health so that I can review device health and log service records",
+      "featureId": 11631,
+      "slug": "service-coordinator-tcr-device",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11632": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As a cash operations user, I want the Device usage widget to open its detail page at /usage so that I can review how devices are used",
+      "featureId": 11632,
+      "slug": "cash-operations-user-device",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11633": {
       "status": "PENDING",
-      "title": "As a release approver, I want production readiness decided only on agreed acceptance evidence and accountable approval so that neither a BRD nor generated code alone is treated as proof of readiness",
-      "featureId": 430572,
-      "slug": "release-approver-production-readiness",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Current device inventory widget to show total cash across all devices so that I can see overall cash position at a glance",
+      "featureId": 11633,
+      "slug": "cash-operations-user-current",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430573": {
+    "FEATURE-11634": {
       "status": "PENDING",
-      "title": "As a delivery lead, I want every artifact that cannot be produced in the current generation step identified as a gap with a specific downstream handoff so that nothing is claimed to exist that does not",
-      "featureId": 430573,
-      "slug": "delivery-lead-every-artifact",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Current device inventory widget to list the top 3 devices by cash on hand so that I can see where most cash is held",
+      "featureId": 11634,
+      "slug": "cash-operations-user-current-f-11634",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430574": {
+    "FEATURE-11635": {
       "status": "PENDING",
-      "title": "Verify readiness decisions are gated on agreed evidence and accountable approval",
-      "featureId": 430574,
-      "slug": "verify-readiness-decisions-are",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Historical EOD inventory widget to chart end-of-day cash by region over the last 10 days so that I can see regional trends",
+      "featureId": 11635,
+      "slug": "cash-operations-user-historical-f-11635",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430575": {
+    "FEATURE-11636": {
       "status": "PENDING",
-      "title": "Verify unproduced artifacts are reported as gaps with specific downstream handoffs",
-      "featureId": 430575,
-      "slug": "verify-unproduced-artifacts-are",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the ATM cash replenish history widget to show flagged ATM count and unscheduled order cost for the last 90 days so that I can spot costly replenishment patterns",
+      "featureId": 11636,
+      "slug": "cash-operations-user-atm-f-11636",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430578": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "Investigate artifact gaps and acceptance evidence needed for the production readiness gate and define downstream handoffs",
-      "featureId": 430578,
-      "slug": "investigate-artifact-gaps-acceptance",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
-    },
-    "FEATURE-430579": {
+    "FEATURE-11637": {
       "status": "PENDING",
-      "title": "Unsupported claims of BRD completeness or production readiness reach release approval",
-      "featureId": 430579,
-      "slug": "unsupported-claims-brd-completeness",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the ATM cash replenish history widget to list the top 3 flagged ATMs so that I can see which machines drive unscheduled orders",
+      "featureId": 11637,
+      "slug": "cash-operations-user-atm-f-11637",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430580": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance",
-      "featureId": 430580,
-      "slug": "branch-cash-analyst-scoped",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
-    },
-    "FEATURE-430581": {
+    "FEATURE-11638": {
       "status": "PENDING",
-      "title": "As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device",
-      "featureId": 430581,
-      "slug": "branch-cash-analyst-review",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Cash order management widget to list ATMs that need loading so that I can order cash before they run empty",
+      "featureId": 11638,
+      "slug": "cash-operations-user-cash-f-11638",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430582": {
+    "FEATURE-11639": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a cash operations analyst, I want to analyze ATM usage and overstock by scope so that I can target cash reduction and reallocation",
-      "featureId": 430582,
-      "slug": "cash-operations-analyst-analyze",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want the Cash order management widget to list ATMs whose bill acceptor is nearly full so that I can schedule emptying",
+      "featureId": 11639,
+      "slug": "cash-operations-user-cash-f-11639",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430583": {
+    "FEATURE-11640": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As an analyst, I want the Overstock analysis widget to show total cash overage and flagged device count so that I can size the excess cash problem",
+      "featureId": 11640,
+      "slug": "analyst-overstock-analysis-widget-f-11640",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11641": {
+      "status": "NEEDS_CLARIFICATION",
+      "title": "As an analyst, I want the Overstock analysis widget to list the 3 worst average discrepancies so that I can target the most overstocked devices",
+      "featureId": 11641,
+      "slug": "analyst-overstock-analysis-widget-f-11641",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
+    },
+    "FEATURE-11642": {
       "status": "PENDING",
-      "title": "As a cash operations manager, I want to view branch cash positioning and cash orders by region and branch so that I can focus replenishment and ordering decisions",
-      "featureId": 430583,
-      "slug": "cash-operations-manager-view",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a service coordinator, I want the TCR device health widget to show Downtime, Maintenance and Proactive counts so that I can see service workload at a glance",
+      "featureId": 11642,
+      "slug": "service-coordinator-tcr-device-f-11642",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430584": {
+    "FEATURE-11643": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a device operations user, I want to see TCR device health and usage with uptime and utilization classifications so that I can find imbalances and errors",
-      "featureId": 430584,
-      "slug": "device-operations-user-see",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a service coordinator, I want the TCR device health widget to list the TCR devices with the longest current downtime so that I can prioritise service",
+      "featureId": 11643,
+      "slug": "service-coordinator-tcr-device-f-11643",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430586": {
+    "FEATURE-11644": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As an Admin, User or Service Provider, I want every page, API, export, job, configuration screen and write restricted to my institution, tenant, location and serviced device models so that I only see and change what my role permits",
-      "featureId": 430586,
-      "slug": "admin-user-or-service",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want a denomination stacked bar chart on the Current Device Inventory page so that I can see the dollar breakdown of cash by denomination",
+      "featureId": 11644,
+      "slug": "cash-operations-user-denomination",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430587": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As a user, I want TCR usage health views with scope and date selection so that I can see uptime, utilization, imbalances and errors for the devices I am allowed to view",
-      "featureId": 430587,
-      "slug": "user-tcr-usage-health",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+    "FEATURE-11645": {
+      "status": "PENDING",
+      "title": "As a cash operations user, I want a tooltip on denomination chart bars so that I can read exact dollar values per denomination and the bar total",
+      "featureId": 11645,
+      "slug": "cash-operations-user-tooltip",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430588": {
+    "FEATURE-11646": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "Assess existing, integration and new-work dependencies and source-supported integrations for Cash Intelligence",
-      "featureId": 430588,
-      "slug": "assess-existing-integration-new",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want a Device Type selector on the Current Device Inventory page so that I can focus on ATMs, TCRs or both at every drill level",
+      "featureId": 11646,
+      "slug": "cash-operations-user-device-f-11646",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430589": {
+    "FEATURE-11647": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "Unsupported completeness or production-readiness claims and unverified Cash Intelligence dependencies and integrations",
-      "featureId": 430589,
-      "slug": "unsupported-completeness-or-production",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a cash operations user, I want Coin Dispenser inventory rolled into its linked TCR so that I see one entry per TCR with its full cash position",
+      "featureId": 11647,
+      "slug": "cash-operations-user-coin",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430590": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "Enforce fail-closed, role- and scope-restricted access control for Admin, User and Service Provider across pages, APIs, exports, jobs, configuration and writes",
-      "featureId": 430590,
-      "slug": "enforce-fail-closed-role",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+    "FEATURE-11648": {
+      "status": "PENDING",
+      "title": "As a cash operations user, I want to search the Current Device Inventory by name so that I can quickly find a region, branch or device",
+      "featureId": 11648,
+      "slug": "cash-operations-user-search",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430940": {
+    "FEATURE-11676": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a platform operator, I want Cash Intelligence to ingest source data from Cash Optimizer/EJ and iQ so that every page is built on current, trustworthy data",
-      "featureId": 430940,
-      "slug": "platform-operator-cash-intelligence",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As an Admin, I want to open every analytics page in My institution and the Admin section without branch or site restriction so that I can oversee cash operations across the whole institution",
+      "featureId": 11676,
+      "slug": "admin-open-every-analytics",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430941": {
+    "FEATURE-11677": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a user, I want to see cash and device data scoped to my region, branch or device so that I only see what I am entitled to",
-      "featureId": 430941,
-      "slug": "user-see-cash-device",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a User, I want to view all My institution analytics pages scoped to my assigned branches and sites so that I only see cash data for the locations I am responsible for",
+      "featureId": 11677,
+      "slug": "user-view-all-my",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430942": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As a cash manager, I want to review historical end-of-day balances and replenishment so that I can understand cash movement over time",
-      "featureId": 430942,
-      "slug": "cash-manager-review-historical",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+    "FEATURE-11678": {
+      "status": "PENDING",
+      "title": "As an Admin, I want every Settings change checked against my Admin role and recorded with my identity so that configuration changes are authorised and traceable",
+      "featureId": 11678,
+      "slug": "admin-every-settings-change",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430943": {
+    "FEATURE-11679": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As an analyst, I want to analyse ATM usage and overstock so that I can spot hotspots, outliers and excess cash",
-      "featureId": 430943,
-      "slug": "analyst-analyse-atm-usage",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As an Admin, I want roles and branch or site access to be held and managed in Cash Intelligence so that access is controlled consistently regardless of the sign-in provider's role claims",
+      "featureId": 11679,
+      "slug": "admin-roles-branch-or",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430944": {
+    "FEATURE-11687": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As an operations user, I want to see TCR/TCD device health and branch cash positioning so that I can act on downtime and cash imbalances",
-      "featureId": 430944,
-      "slug": "operations-user-see-tcr",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a signed-in user, I want to see my initials avatar, name and role chip at the top of my Profile page so that I can confirm which account I am using",
+      "featureId": 11687,
+      "slug": "signed-in-user-see",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430945": {
+    "FEATURE-11688": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a signed-in user, I want to authenticate and select my tenant through the identity platform so that I reach only my institution's Cash Intelligence data",
-      "featureId": 430945,
-      "slug": "signed-in-user-authenticate",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a signed-in user, I want to view my Email, Phone and Role as read-only fields on my Profile page so that I can check my account details without changing them",
+      "featureId": 11688,
+      "slug": "signed-in-user-view",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430946": {
+    "FEATURE-11689": {
       "status": "NEEDS_CLARIFICATION",
-      "title": "As a frontend developer, I want approved API and OpenAPI contracts for Cash Intelligence so that the user interface and services integrate against a stable interface",
-      "featureId": 430946,
-      "slug": "frontend-developer-approved-api",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+      "title": "As a signed-in user, I want to see which branches and sites I have access to on my Profile page so that I understand the scope of data I can view",
+      "featureId": 11689,
+      "slug": "signed-in-user-see-f-11689",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     },
-    "FEATURE-430947": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As an admin, I want to configure thresholds and receive alerts and exports so that Cash Intelligence reflects my institution's rules",
-      "featureId": 430947,
-      "slug": "admin-configure-thresholds-receive",
-      "updatedAt": "2026-12-18T15:24:46.321Z"
+    "FEATURE-11695": {
+      "status": "PENDING",
+      "title": "As a cash operations user, I want a TCR with a linked Coin Dispenser to show '(+ coins)' after its device label so that I can tell at a glance that its figures include coin",
+      "featureId": 11695,
+      "slug": "cash-operations-user-tcr",
+      "updatedAt": "2026-12-18T15:50:26.451Z"
     }
   }
 }

@@ -5,7 +5,7 @@
 
 ## Project
 
-- Name: Astra
+- Name: awsqa181226
 - Architecture mode: monolith
 - Context status: Pending workspace discovery
 
