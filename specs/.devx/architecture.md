@@ -4,10 +4,6 @@
 
 ## Feature Map
 
-### As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance
-- 1 user stories
-- Stories: As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance
-
 ### As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device
 - 1 user stories
 - Stories: As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device

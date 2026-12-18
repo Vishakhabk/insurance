@@ -1,60 +1,9 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-18T15:50:26.451Z",
+  "generatedAt": "2026-12-18T15:54:42.607Z",
   "enableTdd": false,
-  "totalFeatures": 33,
+  "totalFeatures": 32,
   "features": [
-    {
-      "id": 11624,
-      "taskId": "FEATURE-11624",
-      "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
-      "slug": "cash-operations-user-dashboard",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: source OQ-004 leaves the Dashboard route itself and other page routes unstated. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: source OQ-005: no NFRs stated in the canonical source; accessibility conformance level is open (source OQ-021). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-3",
-          "text": "OQ-003. [BLOCKING] Question: source OQ-012: the cash operations user actor is not mapped to a defined role. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-4",
-          "text": "OQ-004. [BLOCKING] Question: source OQ-013 asks whether two pages lacking widgets is intended. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-5",
-          "text": "OQ-005. [BLOCKING] Question: source OQ-003 naming inconsistencies affecting the TCR device health and Device usage widgets. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-dashboard/specs.md",
-        "requirements": "specs/cash-operations-user-dashboard/requirements.md",
-        "tasks": "specs/cash-operations-user-dashboard/tasks.md",
-        "prompt": "specs/cash-operations-user-dashboard/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11624,
-          "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
     {
       "id": 11625,
       "taskId": "FEATURE-11625",

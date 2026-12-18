@@ -1,14 +1,7 @@
 {
   "trackerVersion": 1,
-  "updatedAt": "2026-12-18T15:50:26.451Z",
+  "updatedAt": "2026-12-18T15:54:42.607Z",
   "tasks": {
-    "FEATURE-11624": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
-      "featureId": 11624,
-      "slug": "cash-operations-user-dashboard",
-      "updatedAt": "2026-12-18T15:50:26.451Z"
-    },
     "FEATURE-11625": {
       "status": "NEEDS_CLARIFICATION",
       "title": "As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device",
