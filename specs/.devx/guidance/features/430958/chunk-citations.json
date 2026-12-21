@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "featureId": 430958,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c198bd30c5e"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/navigation-and-routes.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c7be52348c6"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/open-questions.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c9985c13f53"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c9985c13f53"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c9985c13f53"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c9985c13f53"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c9985c13f53"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "c87c814bf01"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c87c814bf01"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c87c814bf01"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c53d969148a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c53d969148a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "cba6865b06a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "cba6865b06a"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "c1afda903b3"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-018",
+      "kind": "row",
+      "chunkIds": [
+        "c4dfbf2d96f"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "c4dfbf2d96f"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "cd9be644f61"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-021",
+      "kind": "row",
+      "chunkIds": [
+        "c35ce13e166"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-settings.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "c7be52348c6"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/open-questions.md"
+      ]
+    }
+  ]
+}

@@ -6,80 +6,80 @@
       "id": "GR-001",
       "kind": "row",
       "chunkIds": [
-        "c6174dab80a"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/architecture-overview.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-002",
       "kind": "row",
       "chunkIds": [
-        "c6174dab80a"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/architecture-overview.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-003",
       "kind": "row",
       "chunkIds": [
-        "c6174dab80a"
+        "c3b8b8a9c59"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/architecture-overview.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-004",
       "kind": "row",
       "chunkIds": [
-        "cdbc77d0165"
+        "c3b8b8a9c59"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/architecture-overview.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-005",
       "kind": "row",
       "chunkIds": [
-        "cdbc77d0165"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/architecture-overview.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-006",
       "kind": "row",
       "chunkIds": [
-        "cb2ba76e4e0"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-007",
       "kind": "row",
       "chunkIds": [
-        "cb2ba76e4e0"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
       "id": "GR-008",
       "kind": "row",
       "chunkIds": [
-        "cb2ba76e4e0"
+        "c1a2d4045d5"
       ],
       "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
+        "products/cash-intelligence/data/data-processing-flow.md"
       ]
     },
     {
@@ -96,7 +96,7 @@
       "id": "GR-010",
       "kind": "row",
       "chunkIds": [
-        "c1a2d4045d5"
+        "cc1b8e045bf"
       ],
       "paths": [
         "products/cash-intelligence/data/data-processing-flow.md"
@@ -106,84 +106,44 @@
       "id": "GR-011",
       "kind": "row",
       "chunkIds": [
-        "c1a2d4045d5"
+        "ca25c069df3"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/architecture/architecture-overview.md"
       ]
     },
     {
       "id": "GR-012",
       "kind": "row",
       "chunkIds": [
-        "c1a2d4045d5"
+        "c36c7a7ac4c"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
       ]
     },
     {
       "id": "GR-013",
       "kind": "row",
       "chunkIds": [
-        "c1a2d4045d5"
+        "cb2ba76e4e0"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
       ]
     },
     {
       "id": "GR-014",
       "kind": "row",
       "chunkIds": [
-        "c1a2d4045d5"
+        "cb2ba76e4e0"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
       ]
     },
     {
       "id": "GR-015",
-      "kind": "row",
-      "chunkIds": [
-        "c269f581b84"
-      ],
-      "paths": [
-        "products/cash-intelligence/architecture/api-contract.md"
-      ]
-    },
-    {
-      "id": "GR-016",
-      "kind": "row",
-      "chunkIds": [
-        "c36c7a7ac4c"
-      ],
-      "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
-      ]
-    },
-    {
-      "id": "GR-017",
-      "kind": "row",
-      "chunkIds": [
-        "c36c7a7ac4c"
-      ],
-      "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
-      ]
-    },
-    {
-      "id": "GR-018",
-      "kind": "row",
-      "chunkIds": [
-        "c36c7a7ac4c"
-      ],
-      "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
-      ]
-    },
-    {
-      "id": "GR-019",
       "kind": "row",
       "chunkIds": [
         "cba0b4ec22d"
@@ -193,17 +153,7 @@
       ]
     },
     {
-      "id": "GR-020",
-      "kind": "row",
-      "chunkIds": [
-        "c6199b14f04"
-      ],
-      "paths": [
-        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
-      ]
-    },
-    {
-      "id": "GR-021",
+      "id": "GR-016",
       "kind": "row",
       "chunkIds": [
         "c1894a003e3"
@@ -213,17 +163,17 @@
       ]
     },
     {
-      "id": "GR-022",
+      "id": "GR-017",
       "kind": "row",
       "chunkIds": [
-        "c78cf6bab7c"
+        "c6199b14f04"
       ],
       "paths": [
-        "projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md"
+        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
       ]
     },
     {
-      "id": "GR-023",
+      "id": "GR-018",
       "kind": "row",
       "chunkIds": [
         "caa5394cb38"
@@ -233,7 +183,27 @@
       ]
     },
     {
-      "id": "GR-024",
+      "id": "GR-019",
+      "kind": "row",
+      "chunkIds": [
+        "cbf0596b243"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/scope-and-boundaries.md"
+      ]
+    },
+    {
+      "id": "GR-020",
+      "kind": "row",
+      "chunkIds": [
+        "c78cf6bab7c"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md"
+      ]
+    },
+    {
+      "id": "GR-021",
       "kind": "row",
       "chunkIds": [
         "c21c2878818"
@@ -243,10 +213,40 @@
       ]
     },
     {
+      "id": "GR-022",
+      "kind": "row",
+      "chunkIds": [
+        "cdbc77d0165"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
+      "id": "GR-023",
+      "kind": "row",
+      "chunkIds": [
+        "cdbc77d0165"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
+      "id": "GR-024",
+      "kind": "row",
+      "chunkIds": [
+        "c6174dab80a"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/architecture-overview.md"
+      ]
+    },
+    {
       "id": "GR-025",
       "kind": "row",
       "chunkIds": [
-        "c2d6624b158"
+        "c6174dab80a"
       ],
       "paths": [
         "products/cash-intelligence/architecture/architecture-overview.md"
@@ -256,7 +256,7 @@
       "id": "GR-026",
       "kind": "row",
       "chunkIds": [
-        "c2d6624b158"
+        "c6174dab80a"
       ],
       "paths": [
         "products/cash-intelligence/architecture/architecture-overview.md"
@@ -266,74 +266,44 @@
       "id": "GR-027",
       "kind": "row",
       "chunkIds": [
-        "c973332876e"
+        "c2d6624b158"
       ],
       "paths": [
-        "products/cash-intelligence/architecture/platform-and-services.md"
+        "products/cash-intelligence/architecture/architecture-overview.md"
       ]
     },
     {
       "id": "GR-028",
       "kind": "row",
       "chunkIds": [
-        "cc1b8e045bf"
+        "c2d6624b158"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/architecture/architecture-overview.md"
       ]
     },
     {
       "id": "GR-029",
       "kind": "row",
       "chunkIds": [
-        "c3b8b8a9c59"
+        "c2d6624b158"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/architecture/architecture-overview.md"
       ]
     },
     {
       "id": "GR-030",
       "kind": "row",
       "chunkIds": [
-        "c3b8b8a9c59"
+        "c269f581b84"
       ],
       "paths": [
-        "products/cash-intelligence/data/data-processing-flow.md"
+        "products/cash-intelligence/architecture/api-contract.md"
       ]
     },
     {
       "id": "GR-031",
-      "kind": "row",
-      "chunkIds": [
-        "c0c5678782a"
-      ],
-      "paths": [
-        "products/cash-intelligence/data/cash-facts.md"
-      ]
-    },
-    {
-      "id": "GR-032",
-      "kind": "row",
-      "chunkIds": [
-        "c0c5678782a"
-      ],
-      "paths": [
-        "products/cash-intelligence/data/cash-facts.md"
-      ]
-    },
-    {
-      "id": "GR-033",
-      "kind": "row",
-      "chunkIds": [
-        "c4dfbf2d96f"
-      ],
-      "paths": [
-        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
-      ]
-    },
-    {
-      "id": "GR-034",
       "kind": "row",
       "chunkIds": [
         "c372d81a519"
@@ -343,7 +313,67 @@
       ]
     },
     {
+      "id": "GR-032",
+      "kind": "row",
+      "chunkIds": [
+        "c973332876e"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/platform-and-services.md"
+      ]
+    },
+    {
+      "id": "GR-033",
+      "kind": "row",
+      "chunkIds": [
+        "c0c5678782a"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-034",
+      "kind": "row",
+      "chunkIds": [
+        "c0c5678782a"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-035",
+      "kind": "row",
+      "chunkIds": [
+        "c0c5678782a"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
       "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "ce976673d0f"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/open-questions.md"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "ce976673d0f"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/open-questions.md"
+      ]
+    },
+    {
+      "id": "OQ-003",
       "kind": "question",
       "chunkIds": [
         "c70decc78a5"
@@ -353,7 +383,7 @@
       ]
     },
     {
-      "id": "OQ-002",
+      "id": "OQ-004",
       "kind": "question",
       "chunkIds": [
         "c70decc78a5"

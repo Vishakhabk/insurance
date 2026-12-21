@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "featureId": 430953,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c42c320aebb"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c9971b64a23"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c30d7ee80dd"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/forecasting.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "cb4e8c700a8"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "cb4e8c700a8"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c66ec1ac9ac"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c66ec1ac9ac"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "cae3dff1456"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-current-device-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c3648a8a4c7"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c3648a8a4c7"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    }
+  ]
+}

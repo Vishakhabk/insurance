@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "featureId": 430954,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c04f59bfe42"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/configuration-and-rules.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c1137671e3c"
+      ],
+      "paths": [
+        "products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "c47bd32f8a3"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c93f88f38a5"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c7798488ee9"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c451eb3e991"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-overstock-analysis.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "cd9be644f61"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "cb2ac475ef5"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-tcr-usage-health.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c369b147491"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-tcr-usage-health.md"
+      ]
+    }
+  ]
+}

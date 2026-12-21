@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "featureId": 430955,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "c42c320aebb"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "c70decc78a5"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "ce995ff4654"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "ce995ff4654"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "ce995ff4654"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c7798488ee9"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "c7798488ee9"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "cb4e8c700a8"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c47bd32f8a3"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c47bd32f8a3"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c40a184d5e4"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/device-health.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c8a12c43214"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "cf575cc7090",
+        "c730b1fb175"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/api-contract.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c8a12c43214"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c3648a8a4c7"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c3648a8a4c7"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-017",
+      "kind": "row",
+      "chunkIds": [
+        "c8a12c43214"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "c42c320aebb"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "ce995ff4654"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "featureId": 430957,
+  "citations": [
+    {
+      "id": "GR-001",
+      "kind": "row",
+      "chunkIds": [
+        "cb4e8c700a8"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-002",
+      "kind": "row",
+      "chunkIds": [
+        "cb4e8c700a8"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/01-business-product/business-rules.md"
+      ]
+    },
+    {
+      "id": "GR-003",
+      "kind": "row",
+      "chunkIds": [
+        "cae232b9eb7"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/export-and-report-specifications.md"
+      ]
+    },
+    {
+      "id": "GR-004",
+      "kind": "row",
+      "chunkIds": [
+        "c753a392e4d"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/03-design-architecture/export-and-report-specifications.md"
+      ]
+    },
+    {
+      "id": "GR-005",
+      "kind": "row",
+      "chunkIds": [
+        "c9971b64a23"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-006",
+      "kind": "row",
+      "chunkIds": [
+        "c9971b64a23"
+      ],
+      "paths": [
+        "products/cash-intelligence/data/cash-facts.md"
+      ]
+    },
+    {
+      "id": "GR-007",
+      "kind": "row",
+      "chunkIds": [
+        "cc642ea6f49"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-008",
+      "kind": "row",
+      "chunkIds": [
+        "cc94fabe2dc"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-009",
+      "kind": "row",
+      "chunkIds": [
+        "c8a12c43214"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-010",
+      "kind": "row",
+      "chunkIds": [
+        "c8a12c43214"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/ci-service-api.openapi.yaml"
+      ]
+    },
+    {
+      "id": "GR-011",
+      "kind": "row",
+      "chunkIds": [
+        "c76553f6dff"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-012",
+      "kind": "row",
+      "chunkIds": [
+        "c76553f6dff"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-013",
+      "kind": "row",
+      "chunkIds": [
+        "c76553f6dff"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-014",
+      "kind": "row",
+      "chunkIds": [
+        "c7798488ee9"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-015",
+      "kind": "row",
+      "chunkIds": [
+        "c7798488ee9"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "GR-016",
+      "kind": "row",
+      "chunkIds": [
+        "c47bd32f8a3"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md"
+      ]
+    },
+    {
+      "id": "OQ-001",
+      "kind": "question",
+      "chunkIds": [
+        "c7be52348c6"
+      ],
+      "paths": [
+        "products/cash-intelligence/architecture/open-questions.md"
+      ]
+    },
+    {
+      "id": "OQ-002",
+      "kind": "question",
+      "chunkIds": [
+        "cdbd80bae1d"
+      ],
+      "paths": [
+        "projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md"
+      ]
+    }
+  ]
+}
