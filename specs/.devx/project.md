@@ -14,14 +14,8 @@ Every feature has:
 - `requirements.md` — Implementation acceptance checklist
 - `prompt.md` — Ready-to-use implementation prompt
 
-## Features (32)
+## Features (26)
 
-- **Verify readiness decisions are gated on agreed evidence and accountable approval** (0 user stories)
-- **Verify unproduced artifacts are reported as gaps with specific downstream handoffs** (0 user stories)
-- **Investigate artifact gaps and acceptance evidence needed for the production readiness gate and define downstream handoffs** (0 user stories)
-- **Unsupported claims of BRD completeness or production readiness reach release approval** (1 user stories)
-- **As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance** (1 user stories)
-- **As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device** (1 user stories)
 - **As a cash operations analyst, I want to analyze ATM usage and overstock by scope so that I can target cash reduction and reallocation** (0 user stories)
 - **As a cash operations manager, I want to view branch cash positioning and cash orders by region and branch so that I can focus replenishment and ordering decisions** (0 user stories)
 - **As a device operations user, I want to see TCR device health and usage with uptime and utilization classifications so that I can find imbalances and errors** (1 user stories)

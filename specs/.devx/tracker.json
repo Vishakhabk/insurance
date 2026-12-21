@@ -1,49 +1,7 @@
 {
   "trackerVersion": 1,
-  "updatedAt": "2026-12-21T05:27:44.722Z",
+  "updatedAt": "2026-12-21T05:28:33.920Z",
   "tasks": {
-    "FEATURE-430574": {
-      "status": "PENDING",
-      "title": "Verify readiness decisions are gated on agreed evidence and accountable approval",
-      "featureId": 430574,
-      "slug": "verify-readiness-decisions-are",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
-    "FEATURE-430575": {
-      "status": "PENDING",
-      "title": "Verify unproduced artifacts are reported as gaps with specific downstream handoffs",
-      "featureId": 430575,
-      "slug": "verify-unproduced-artifacts-are",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
-    "FEATURE-430578": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "Investigate artifact gaps and acceptance evidence needed for the production readiness gate and define downstream handoffs",
-      "featureId": 430578,
-      "slug": "investigate-artifact-gaps-acceptance",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
-    "FEATURE-430579": {
-      "status": "PENDING",
-      "title": "Unsupported claims of BRD completeness or production readiness reach release approval",
-      "featureId": 430579,
-      "slug": "unsupported-claims-brd-completeness",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
-    "FEATURE-430580": {
-      "status": "NEEDS_CLARIFICATION",
-      "title": "As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance",
-      "featureId": 430580,
-      "slug": "branch-cash-analyst-scoped",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
-    "FEATURE-430581": {
-      "status": "PENDING",
-      "title": "As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device",
-      "featureId": 430581,
-      "slug": "branch-cash-analyst-review",
-      "updatedAt": "2026-12-21T05:27:44.722Z"
-    },
     "FEATURE-430582": {
       "status": "NEEDS_CLARIFICATION",
       "title": "As a cash operations analyst, I want to analyze ATM usage and overstock by scope so that I can target cash reduction and reallocation",
