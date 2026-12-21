@@ -1,1008 +1,1132 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-18T15:56:59.356Z",
+  "generatedAt": "2026-12-21T05:27:44.722Z",
   "enableTdd": false,
-  "totalFeatures": 33,
+  "totalFeatures": 32,
   "features": [
     {
-      "id": 11624,
-      "taskId": "FEATURE-11624",
-      "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
-      "slug": "cash-operations-user-dashboard",
+      "id": 430574,
+      "taskId": "FEATURE-430574",
+      "title": "Verify readiness decisions are gated on agreed evidence and accountable approval",
+      "slug": "verify-readiness-decisions-are",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/verify-readiness-decisions-are/specs.md",
+        "requirements": "specs/verify-readiness-decisions-are/requirements.md",
+        "tasks": "specs/verify-readiness-decisions-are/tasks.md",
+        "prompt": "specs/verify-readiness-decisions-are/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430575,
+      "taskId": "FEATURE-430575",
+      "title": "Verify unproduced artifacts are reported as gaps with specific downstream handoffs",
+      "slug": "verify-unproduced-artifacts-are",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/verify-unproduced-artifacts-are/specs.md",
+        "requirements": "specs/verify-unproduced-artifacts-are/requirements.md",
+        "tasks": "specs/verify-unproduced-artifacts-are/tasks.md",
+        "prompt": "specs/verify-unproduced-artifacts-are/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430578,
+      "taskId": "FEATURE-430578",
+      "title": "Investigate artifact gaps and acceptance evidence needed for the production readiness gate and define downstream handoffs",
+      "slug": "investigate-artifact-gaps-acceptance",
       "state": "planned",
       "status": "needs-clarification",
       "openQuestions": [
         {
           "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: source OQ-004 leaves the Dashboard route itself and other page routes unstated. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-001. [BLOCKING] Question: The backlog project for R1 (BAP vs ACI) and the relation of existing stories to REQ-CI-* rows is unresolved; this affects where gap handoff targets (target step or work item) can point. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: source OQ-005: no NFRs stated in the canonical source; accessibility conformance level is open (source OQ-021). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-002. [BLOCKING] Question: Owner roles and approvers are not stated in the project charter; this affects which downstream owners and accountable approver roles the readiness gate can name. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-3",
-          "text": "OQ-003. [BLOCKING] Question: source OQ-012: the cash operations user actor is not mapped to a defined role. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-003. [BLOCKING] Question: R1 scope is undecided (source OQ-022); a completeness or readiness statement depends on which rows are in R1, so this is a disposition to agree beforehand. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-4",
-          "text": "OQ-004. [BLOCKING] Question: source OQ-013 asks whether two pages lacking widgets is intended. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-004. [BLOCKING] Conflict: source OQ-014 states Jira R1 stories exist in project BAP while the delivery model places the generated backlog in project ACI; handoff target work items cannot be named until one project is confirmed. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/investigate-artifact-gaps-acceptance/specs.md",
+        "requirements": "specs/investigate-artifact-gaps-acceptance/requirements.md",
+        "tasks": "specs/investigate-artifact-gaps-acceptance/tasks.md",
+        "prompt": "specs/investigate-artifact-gaps-acceptance/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430579,
+      "taskId": "FEATURE-430579",
+      "title": "Unsupported claims of BRD completeness or production readiness reach release approval",
+      "slug": "unsupported-claims-brd-completeness",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/unsupported-claims-brd-completeness/specs.md",
+        "requirements": "specs/unsupported-claims-brd-completeness/requirements.md",
+        "tasks": "specs/unsupported-claims-brd-completeness/tasks.md",
+        "prompt": "specs/unsupported-claims-brd-completeness/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430579,
+          "title": "Unsupported claims of BRD completeness or production readiness reach release approval",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430580,
+      "taskId": "FEATURE-430580",
+      "title": "As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance",
+      "slug": "branch-cash-analyst-scoped",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: How region/branch scope is derived for a user is open (host system for assigned branches unidentified; Q1, Q2, source OQ-002). _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/branch-cash-analyst-scoped/specs.md",
+        "requirements": "specs/branch-cash-analyst-scoped/requirements.md",
+        "tasks": "specs/branch-cash-analyst-scoped/tasks.md",
+        "prompt": "specs/branch-cash-analyst-scoped/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430580,
+          "title": "As a branch cash analyst, I want scoped visibility of current cash inventory across region, branch and device so that I can understand cash positions at a glance",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430581,
+      "taskId": "FEATURE-430581",
+      "title": "As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device",
+      "slug": "branch-cash-analyst-review",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. (related page, does not block this feature) Question: Open question source OQ-012: whether the branch cash analyst persona is a distinct role or a label for Admin/User. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/branch-cash-analyst-review/specs.md",
+        "requirements": "specs/branch-cash-analyst-review/requirements.md",
+        "tasks": "specs/branch-cash-analyst-review/tasks.md",
+        "prompt": "specs/branch-cash-analyst-review/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430581,
+          "title": "As a branch cash analyst, I want to review historical end-of-day balances and replenishment history so that I can understand past cash movement by device",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430582,
+      "taskId": "FEATURE-430582",
+      "title": "As a cash operations analyst, I want to analyze ATM usage and overstock by scope so that I can target cash reduction and reallocation",
+      "slug": "cash-operations-analyst-analyze",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Open question in guidance: whether overstock_lookback_days or the page date period drives the overstock flag. _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Overstock Analysis)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. Conflict: Guidance describes locations being selected via a location filter parameter (LocationId) and states scope is never a client parameter, whereas the backlog requires analysis scoped by region, branch and device through a scope switcher; guidance does not describe scope-switcher counts or a device scope parameter, so the mapping between UI scoping and API LocationId is unconfirmed. (unverified: quote is not in the cited chunk) _(Golden Repo: `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract; `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Overstock Analysis)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-operations-analyst-analyze/specs.md",
+        "requirements": "specs/cash-operations-analyst-analyze/requirements.md",
+        "tasks": "specs/cash-operations-analyst-analyze/tasks.md",
+        "prompt": "specs/cash-operations-analyst-analyze/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430583,
+      "taskId": "FEATURE-430583",
+      "title": "As a cash operations manager, I want to view branch cash positioning and cash orders by region and branch so that I can focus replenishment and ordering decisions",
+      "slug": "cash-operations-manager-view",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-operations-manager-view/specs.md",
+        "requirements": "specs/cash-operations-manager-view/requirements.md",
+        "tasks": "specs/cash-operations-manager-view/tasks.md",
+        "prompt": "specs/cash-operations-manager-view/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430584,
+      "taskId": "FEATURE-430584",
+      "title": "As a device operations user, I want to see TCR device health and usage with uptime and utilization classifications so that I can find imbalances and errors",
+      "slug": "device-operations-user-see",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Ranges for uptime/utilization classification thresholds and rule parameters are not stated in the guidance (architecture Q47). _(Golden Repo: `products/cash-intelligence/data/configuration-and-rules.md` — 10.1 Scalar settings)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: How service providers are scoped to TCR/TCD device models remains open (Q2), affecting which devices a Service Provider sees in health and usage views. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Conflict: Service-provider scoping conflict: requirements scope providers by device model while Link links them per device (Q2). _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…; `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. [BLOCKING] Question: Open question recorded in guidance: whether the 97% uptime cutoff assumes wall-clock uptime, since downtime is clipped to branch hours (stricter than wall-clock). _(Golden Repo: `products/cash-intelligence/data/device-health.md` — 8. Device health (BAP-21, BAP-85))_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/device-operations-user-see/specs.md",
+        "requirements": "specs/device-operations-user-see/requirements.md",
+        "tasks": "specs/device-operations-user-see/tasks.md",
+        "prompt": "specs/device-operations-user-see/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430584,
+          "title": "As a device operations user, I want to see TCR device health and usage with uptime and utilization classifications so that I can find imbalances and errors",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430586,
+      "taskId": "FEATURE-430586",
+      "title": "As an Admin, User or Service Provider, I want every page, API, export, job, configuration screen and write restricted to my institution, tenant, location and serviced device models so that I only see and change what my role permits",
+      "slug": "admin-user-or-service",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Conflict: The requirement scopes Service Providers by device model (serviced models), while Link links providers to devices per device (cfm_device.service_provider_id); the guidance flags this scope mismatch as unsettled (§16 Q2). _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md` — REQ-CI-ROLE-004 — Roles - Service Provider Device Model Scoping; `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…; `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — External Touchpoints Stated in Source)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: source OQ-002: the source of Service Provider serviced device models and the provisioning of roles and assigned branches/sites are unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: Open question Q2 on serviced device models remains unresolved in the architecture touchpoints. _(Golden Repo: `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — Architecture for each touchpoint)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/admin-user-or-service/specs.md",
+        "requirements": "specs/admin-user-or-service/requirements.md",
+        "tasks": "specs/admin-user-or-service/tasks.md",
+        "prompt": "specs/admin-user-or-service/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430587,
+      "taskId": "FEATURE-430587",
+      "title": "As a user, I want TCR usage health views with scope and date selection so that I can see uptime, utilization, imbalances and errors for the devices I am allowed to view",
+      "slug": "user-tcr-usage-health",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: source OQ-003: canonical page name for TCR usage health is unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: source OQ-029: whether the scope carries over to TCR-only pages is unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: Whether the 97% uptime cutoff assumes wall-clock uptime is open (§16 Q19), since uptime is clipped to branch hours. _(Golden Repo: `products/cash-intelligence/data/device-health.md` — 8. Device health (BAP-21, BAP-85); `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/user-tcr-usage-health/specs.md",
+        "requirements": "specs/user-tcr-usage-health/requirements.md",
+        "tasks": "specs/user-tcr-usage-health/tasks.md",
+        "prompt": "specs/user-tcr-usage-health/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430587,
+          "title": "As a user, I want TCR usage health views with scope and date selection so that I can see uptime, utilization, imbalances and errors for the devices I am allowed to view",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430588,
+      "taskId": "FEATURE-430588",
+      "title": "Assess existing, integration and new-work dependencies and source-supported integrations for Cash Intelligence",
+      "slug": "assess-existing-integration-new",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Open question: the source of serviced device models, how service providers are modelled (Q2) and the claim timeline (Q1) remain open. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Open questions: database hosting (Q21), iQ feed agreement (Q3) and Crossroads rulings (Q35, Q36, Q43) remain open. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: Open question: alert email sender and Crossroads ruling (Q13, Q35b) and which time zone is client local time (Q42). _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. [BLOCKING] Question: Open question (architecture §16 Q2): providers are scoped by model in the requirement while Link links them per device; this affects the Service Provider scope dependency. _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…; `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-5",
-          "text": "OQ-005. [BLOCKING] Question: source OQ-003 naming inconsistencies affecting the TCR device health and Device usage widgets. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-005. [BLOCKING] Question: Hosting between AWS and Oracle Cloud for the database remains an open question (§16 Q21). _(Golden Repo: `products/cash-intelligence/architecture/platform-and-services.md` — 2a. Platform and services)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-6",
+          "text": "OQ-006. [BLOCKING] Question: Open question: what Crossroads must still confirm for the Ingress Gateway route to ci-ingest (§16 Q43). _(Golden Repo: `products/cash-intelligence/architecture/platform-and-services.md` — 2a. Platform and services)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-7",
+          "text": "OQ-007. [BLOCKING] Question: source OQ-005: no non-functional requirements are stated in the source requirements. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-8",
+          "text": "OQ-008. [BLOCKING] Question: source OQ-006: technology stack, hosting, data sources and ingestion are not stated in the requirements, which bears on ingestion and storage dependency status. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-9",
+          "text": "OQ-009. [BLOCKING] Question: source OQ-023: whether Cash Intelligence or the host owns user administration screens in R1 is unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-10",
+          "text": "OQ-010. [BLOCKING] Question: source OQ-015: owner roles are not stated in the project charter, which bears on assigning owners to open dependencies. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-11",
+          "text": "OQ-011. [BLOCKING] Question: source OQ-022: which requirement rows are in R1 is unresolved, affecting which data areas apply to the delivery. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-12",
+          "text": "OQ-012. [BLOCKING] Question: source OQ-030: whether alert email sending is in R1 is unresolved, affecting the email integration dependency status. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         }
       ],
       "storyCount": 1,
       "totalStoryPoints": 0,
       "files": {
-        "specs": "specs/cash-operations-user-dashboard/specs.md",
-        "requirements": "specs/cash-operations-user-dashboard/requirements.md",
-        "tasks": "specs/cash-operations-user-dashboard/tasks.md",
-        "prompt": "specs/cash-operations-user-dashboard/prompt.md"
+        "specs": "specs/assess-existing-integration-new/specs.md",
+        "requirements": "specs/assess-existing-integration-new/requirements.md",
+        "tasks": "specs/assess-existing-integration-new/tasks.md",
+        "prompt": "specs/assess-existing-integration-new/prompt.md"
       },
       "userStories": [
         {
-          "id": 11624,
-          "title": "As a cash operations user, I want a Dashboard with seven summary widgets so that I can see cash operations across all views at a glance",
+          "id": 430588,
+          "title": "Assess existing, integration and new-work dependencies and source-supported integrations for Cash Intelligence",
           "state": "New",
           "storyPoints": null
         }
       ]
     },
     {
-      "id": 11625,
-      "taskId": "FEATURE-11625",
-      "title": "As a cash operations user, I want the dashboard widgets to rearrange to my screen size so that I can read them on any device",
-      "slug": "cash-operations-user-dashboard-f-11625",
+      "id": 430589,
+      "taskId": "FEATURE-430589",
+      "title": "Unsupported completeness or production-readiness claims and unverified Cash Intelligence dependencies and integrations",
+      "slug": "unsupported-completeness-or-production",
       "state": "planned",
       "status": "needs-clarification",
       "openQuestions": [
         {
           "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Whether the \"cash operations user\" label is a distinct role or a descriptive label for Admin/User is not stated (source OQ-012). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Actor wording used in user stories (source-backed))_",
+          "text": "OQ-001. [BLOCKING] Question: Legal and Security have not yet accepted that the api account can write tables directly, protected by the write layer, grants, history triggers and anchored audit head (Q65). _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…)_",
           "blocking": true
         },
         {
           "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: Open question source OQ-021: whether WCAG 2.2 AA is the Cash Intelligence accessibility requirement is undecided, which bears on the structural accessibility context at every breakpoint. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-dashboard-f-11625/specs.md",
-        "requirements": "specs/cash-operations-user-dashboard-f-11625/requirements.md",
-        "tasks": "specs/cash-operations-user-dashboard-f-11625/tasks.md",
-        "prompt": "specs/cash-operations-user-dashboard-f-11625/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11626,
-      "taskId": "FEATURE-11626",
-      "title": "As a cash operations user, I want each dashboard widget to open its detail page so that I can drill into the underlying figures",
-      "slug": "cash-operations-user-each",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: source OQ-004: Routes stated only for the seven widget pages; routes for Branch Cash Positioning, TCR Usage Health, Settings and Profile are unresolved. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: source OQ-021: Whether WCAG 2.2 AA is the Cash Intelligence accessibility requirement and who tests the assembled product is unresolved. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-002. [BLOCKING] Question: No non-functional requirements are stated in the source, which bears on what evidence a production-readiness claim can reference. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-3",
-          "text": "OQ-003. [BLOCKING] Conflict: The Device usage widget is routed to /usage, while the detail page named ATM Usage is ATM-only and the widget covers non-coin-dispenser devices; the destination may not match the widget's content (source OQ-003). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions; `cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md` — Routes stated (REQ-CI-DASH-002))_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-each/specs.md",
-        "requirements": "specs/cash-operations-user-each/requirements.md",
-        "tasks": "specs/cash-operations-user-each/tasks.md",
-        "prompt": "specs/cash-operations-user-each/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11626,
-          "title": "As a cash operations user, I want each dashboard widget to open its detail page so that I can drill into the underlying figures",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11627,
-      "taskId": "FEATURE-11627",
-      "title": "As a cash operations user, I want the Historical EOD inventory widget to open the Historical EOD inventory detail page at /historical so that I can drill into end-of-day balance trends",
-      "slug": "cash-operations-user-historical",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Golden Repo source OQ-021: is WCAG 2.2 AA the Cash Intelligence requirement, who tests the assembled product, and what may be stated to customers (Kinective Legal review applies). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-historical/specs.md",
-        "requirements": "specs/cash-operations-user-historical/requirements.md",
-        "tasks": "specs/cash-operations-user-historical/tasks.md",
-        "prompt": "specs/cash-operations-user-historical/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11627,
-          "title": "As a cash operations user, I want the Historical EOD inventory widget to open the Historical EOD inventory detail page at /historical so that I can drill into end-of-day balance trends",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11628,
-      "taskId": "FEATURE-11628",
-      "title": "As a cash operations user, I want the ATM cash replenish history widget to open its detail page at /replenish-history so that I can review replenishment history for my ATMs",
-      "slug": "cash-operations-user-atm",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-atm/specs.md",
-        "requirements": "specs/cash-operations-user-atm/requirements.md",
-        "tasks": "specs/cash-operations-user-atm/tasks.md",
-        "prompt": "specs/cash-operations-user-atm/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11628,
-          "title": "As a cash operations user, I want the ATM cash replenish history widget to open its detail page at /replenish-history so that I can review replenishment history for my ATMs",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11629,
-      "taskId": "FEATURE-11629",
-      "title": "As a cash operations user, I want the Cash order management widget to open its detail page at /forecasting so that I can manage cash orders",
-      "slug": "cash-operations-user-cash",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-cash/specs.md",
-        "requirements": "specs/cash-operations-user-cash/requirements.md",
-        "tasks": "specs/cash-operations-user-cash/tasks.md",
-        "prompt": "specs/cash-operations-user-cash/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11629,
-          "title": "As a cash operations user, I want the Cash order management widget to open its detail page at /forecasting so that I can manage cash orders",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11630,
-      "taskId": "FEATURE-11630",
-      "title": "As an analyst, I want the Overstock analysis widget to open its detail page at /overstock so that I can analyze excess cash",
-      "slug": "analyst-overstock-analysis-widget",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/analyst-overstock-analysis-widget/specs.md",
-        "requirements": "specs/analyst-overstock-analysis-widget/requirements.md",
-        "tasks": "specs/analyst-overstock-analysis-widget/tasks.md",
-        "prompt": "specs/analyst-overstock-analysis-widget/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11631,
-      "taskId": "FEATURE-11631",
-      "title": "As a service coordinator, I want the TCR device health widget to open its detail page at /health so that I can review device health and log service records",
-      "slug": "service-coordinator-tcr-device",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: The dashboard widget endpoint (including the tcr-health widget) is restricted to roles admin and user, while the Service Provider role has access to the TCR/TCD Maintenance Status and Usage and Health pages but its role set is not allowed on the dashboard widget; the owned feature statement names a service coordinator, whose mapping to Admin, User or Service Provider is not stated. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Dashboard; `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Access-control roles (source-backed, REQ-CI-ROLE-001–004))_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. Question: The glossary records that TCD is undefined (source OQ-003), which matters for the page title of /health. (unverified: quote is not in the cited chunk) _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/source-intake-status.md` — Source Intake Status)_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/service-coordinator-tcr-device/specs.md",
-        "requirements": "specs/service-coordinator-tcr-device/requirements.md",
-        "tasks": "specs/service-coordinator-tcr-device/tasks.md",
-        "prompt": "specs/service-coordinator-tcr-device/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11631,
-          "title": "As a service coordinator, I want the TCR device health widget to open its detail page at /health so that I can review device health and log service records",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11632,
-      "taskId": "FEATURE-11632",
-      "title": "As a cash operations user, I want the Device usage widget to open its detail page at /usage so that I can review how devices are used",
-      "slug": "cash-operations-user-device",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: The catalog states the Device usage widget scope as non-coin-dispenser devices but the detail page scope as ATM devices only (referencing source OQ-003), and the domain model says TCD is undefined; the widget and page device scopes therefore differ and are unresolved. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md` — Dashboard widgets (seven, per REQ-CI-DASH-001/-002); `cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md` — Device types named in the source)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-device/specs.md",
-        "requirements": "specs/cash-operations-user-device/requirements.md",
-        "tasks": "specs/cash-operations-user-device/tasks.md",
-        "prompt": "specs/cash-operations-user-device/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11632,
-          "title": "As a cash operations user, I want the Device usage widget to open its detail page at /usage so that I can review how devices are used",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11633,
-      "taskId": "FEATURE-11633",
-      "title": "As a cash operations user, I want the Current device inventory widget to show total cash across all devices so that I can see overall cash position at a glance",
-      "slug": "cash-operations-user-current",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-current/specs.md",
-        "requirements": "specs/cash-operations-user-current/requirements.md",
-        "tasks": "specs/cash-operations-user-current/tasks.md",
-        "prompt": "specs/cash-operations-user-current/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11633,
-          "title": "As a cash operations user, I want the Current device inventory widget to show total cash across all devices so that I can see overall cash position at a glance",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11634,
-      "taskId": "FEATURE-11634",
-      "title": "As a cash operations user, I want the Current device inventory widget to list the top 3 devices by cash on hand so that I can see where most cash is held",
-      "slug": "cash-operations-user-current-f-11634",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-current-f-11634/specs.md",
-        "requirements": "specs/cash-operations-user-current-f-11634/requirements.md",
-        "tasks": "specs/cash-operations-user-current-f-11634/tasks.md",
-        "prompt": "specs/cash-operations-user-current-f-11634/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11634,
-          "title": "As a cash operations user, I want the Current device inventory widget to list the top 3 devices by cash on hand so that I can see where most cash is held",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11635,
-      "taskId": "FEATURE-11635",
-      "title": "As a cash operations user, I want the Historical EOD inventory widget to chart end-of-day cash by region over the last 10 days so that I can see regional trends",
-      "slug": "cash-operations-user-historical-f-11635",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-historical-f-11635/specs.md",
-        "requirements": "specs/cash-operations-user-historical-f-11635/requirements.md",
-        "tasks": "specs/cash-operations-user-historical-f-11635/tasks.md",
-        "prompt": "specs/cash-operations-user-historical-f-11635/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11635,
-          "title": "As a cash operations user, I want the Historical EOD inventory widget to chart end-of-day cash by region over the last 10 days so that I can see regional trends",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11636,
-      "taskId": "FEATURE-11636",
-      "title": "As a cash operations user, I want the ATM cash replenish history widget to show flagged ATM count and unscheduled order cost for the last 90 days so that I can spot costly replenishment patterns",
-      "slug": "cash-operations-user-atm-f-11636",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. Conflict: The story defines cost as total unscheduled orders multiplied by a configurable per-order cost, while the guidance also stores a per-order cost_amount derived from the CO contract tariff (ExecutionRunCost); the guidance says displayed unscheduled cost uses the unscheduled_order_cost setting and cost_amount is kept for reconciliation. The classification of 'unscheduled' is also ambiguous: the cash_order.source_run_type (CO RunType) versus the query-time ci_schedule_class from the device's current schedule rule. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/data/cash-facts.md` — 7.4 Cash orders and replenishments (BAP-18, BAP-20))_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-atm-f-11636/specs.md",
-        "requirements": "specs/cash-operations-user-atm-f-11636/requirements.md",
-        "tasks": "specs/cash-operations-user-atm-f-11636/tasks.md",
-        "prompt": "specs/cash-operations-user-atm-f-11636/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11636,
-          "title": "As a cash operations user, I want the ATM cash replenish history widget to show flagged ATM count and unscheduled order cost for the last 90 days so that I can spot costly replenishment patterns",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11637,
-      "taskId": "FEATURE-11637",
-      "title": "As a cash operations user, I want the ATM cash replenish history widget to list the top 3 flagged ATMs so that I can see which machines drive unscheduled orders",
-      "slug": "cash-operations-user-atm-f-11637",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-atm-f-11637/specs.md",
-        "requirements": "specs/cash-operations-user-atm-f-11637/requirements.md",
-        "tasks": "specs/cash-operations-user-atm-f-11637/tasks.md",
-        "prompt": "specs/cash-operations-user-atm-f-11637/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11637,
-          "title": "As a cash operations user, I want the ATM cash replenish history widget to list the top 3 flagged ATMs so that I can see which machines drive unscheduled orders",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11638,
-      "taskId": "FEATURE-11638",
-      "title": "As a cash operations user, I want the Cash order management widget to list ATMs that need loading so that I can order cash before they run empty",
-      "slug": "cash-operations-user-cash-f-11638",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-cash-f-11638/specs.md",
-        "requirements": "specs/cash-operations-user-cash-f-11638/requirements.md",
-        "tasks": "specs/cash-operations-user-cash-f-11638/tasks.md",
-        "prompt": "specs/cash-operations-user-cash-f-11638/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11639,
-      "taskId": "FEATURE-11639",
-      "title": "As a cash operations user, I want the Cash order management widget to list ATMs whose bill acceptor is nearly full so that I can schedule emptying",
-      "slug": "cash-operations-user-cash-f-11639",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: The story requires listing ATMs with days until full, or 'Full now', but and state that ATM acceptor fill has no source and ATM days_until_full is not computed, so the feature's displayed content cannot be produced from the described data. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Cash Order Management; `cash-intelligence-golden-repo/cash-intelligence/data/lineage-register.md` — cash; `cash-intelligence-golden-repo/cash-intelligence/data/cash-facts.md` — 7.1 Current inventory (BAP-16, BAP-58); `cash-intelligence-golden-repo/cash-intelligence/data/forecasting.md` — 9.2 What reads forecasts)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Conflict: The widget must show days until full for ATMs, but the api-contract guidance states daysUntilFull stays null for ATMs (open question Q16), so the data the service provides cannot yet produce the figure the widget must display. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract; `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md` — REQ-CI-DASH-006 — Dashboard - Cash Order Management Widget)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-cash-f-11639/specs.md",
-        "requirements": "specs/cash-operations-user-cash-f-11639/requirements.md",
-        "tasks": "specs/cash-operations-user-cash-f-11639/tasks.md",
-        "prompt": "specs/cash-operations-user-cash-f-11639/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11640,
-      "taskId": "FEATURE-11640",
-      "title": "As an analyst, I want the Overstock analysis widget to show total cash overage and flagged device count so that I can size the excess cash problem",
-      "slug": "analyst-overstock-analysis-widget-f-11640",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Whether the \"analyst\" actor is a distinct role or a descriptive label for Admin/User is not stated (source OQ-012). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Actor wording used in user stories (source-backed))_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/analyst-overstock-analysis-widget-f-11640/specs.md",
-        "requirements": "specs/analyst-overstock-analysis-widget-f-11640/requirements.md",
-        "tasks": "specs/analyst-overstock-analysis-widget-f-11640/tasks.md",
-        "prompt": "specs/analyst-overstock-analysis-widget-f-11640/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11640,
-          "title": "As an analyst, I want the Overstock analysis widget to show total cash overage and flagged device count so that I can size the excess cash problem",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11641,
-      "taskId": "FEATURE-11641",
-      "title": "As an analyst, I want the Overstock analysis widget to list the 3 worst average discrepancies so that I can target the most overstocked devices",
-      "slug": "analyst-overstock-analysis-widget-f-11641",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Golden Repo source OQ-025: whether overstock flagging uses the page Period pill or the configurable lookback (90 days) is unresolved; relevant to which devices the widget lists. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: Golden Repo source OQ-005: non-functional requirements are not stated in the source. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/analyst-overstock-analysis-widget-f-11641/specs.md",
-        "requirements": "specs/analyst-overstock-analysis-widget-f-11641/requirements.md",
-        "tasks": "specs/analyst-overstock-analysis-widget-f-11641/tasks.md",
-        "prompt": "specs/analyst-overstock-analysis-widget-f-11641/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11641,
-          "title": "As an analyst, I want the Overstock analysis widget to list the 3 worst average discrepancies so that I can target the most overstocked devices",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11642,
-      "taskId": "FEATURE-11642",
-      "title": "As a service coordinator, I want the TCR device health widget to show Downtime, Maintenance and Proactive counts so that I can see service workload at a glance",
-      "slug": "service-coordinator-tcr-device-f-11642",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/service-coordinator-tcr-device-f-11642/specs.md",
-        "requirements": "specs/service-coordinator-tcr-device-f-11642/requirements.md",
-        "tasks": "specs/service-coordinator-tcr-device-f-11642/tasks.md",
-        "prompt": "specs/service-coordinator-tcr-device-f-11642/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11642,
-          "title": "As a service coordinator, I want the TCR device health widget to show Downtime, Maintenance and Proactive counts so that I can see service workload at a glance",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11643,
-      "taskId": "FEATURE-11643",
-      "title": "As a service coordinator, I want the TCR device health widget to list the TCR devices with the longest current downtime so that I can prioritise service",
-      "slug": "service-coordinator-tcr-device-f-11643",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: The roles/access chunk (cba32996774 and c304353bd78) says Service Providers are model-scoped while other roles see every device, whereas states User scope is branch/site-scoped; the backlog (feature:11643) states neither, so the widget's role-scoping is unconfirmed. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md` — REQ-CI-SET-001 — Settings - TCR Maintenance Downtime Threshold; `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md` — 2. Three clickable cards act as tabs, each showing a count:)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. Question: Open question: Product must provide a freshness target for TCR device data; the PRD has none, which affects how current the downtime ranking is. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/integrations/freshness-options.md` — Real-time behaviour)_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/service-coordinator-tcr-device-f-11643/specs.md",
-        "requirements": "specs/service-coordinator-tcr-device-f-11643/requirements.md",
-        "tasks": "specs/service-coordinator-tcr-device-f-11643/tasks.md",
-        "prompt": "specs/service-coordinator-tcr-device-f-11643/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11643,
-          "title": "As a service coordinator, I want the TCR device health widget to list the TCR devices with the longest current downtime so that I can prioritise service",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11644,
-      "taskId": "FEATURE-11644",
-      "title": "As a cash operations user, I want a denomination stacked bar chart on the Current Device Inventory page so that I can see the dollar breakdown of cash by denomination",
-      "slug": "cash-operations-user-denomination",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Open question source OQ-012: whether \"cash operations user\" is a distinct role or a label for Admin/User is not stated. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Actor wording used in user stories (source-backed))_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: Which chart library and theme does Cash Intelligence use for the denomination stacked bar chart, and who owns the theme (source OQ-018)? _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-3",
-          "text": "OQ-003. [BLOCKING] Question: Open question source OQ-016: whether Current Device Inventory summary cards follow the Device Type filter; this may also affect whether the chart follows the filter. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-denomination/specs.md",
-        "requirements": "specs/cash-operations-user-denomination/requirements.md",
-        "tasks": "specs/cash-operations-user-denomination/tasks.md",
-        "prompt": "specs/cash-operations-user-denomination/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11644,
-          "title": "As a cash operations user, I want a denomination stacked bar chart on the Current Device Inventory page so that I can see the dollar breakdown of cash by denomination",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11645,
-      "taskId": "FEATURE-11645",
-      "title": "As a cash operations user, I want a tooltip on denomination chart bars so that I can read exact dollar values per denomination and the bar total",
-      "slug": "cash-operations-user-tooltip",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. Question: Chart library and theme for Cash Intelligence charts is an open question (source OQ-018); tooltip colour-matching depends on the chart series colours. (unverified: quote is not in the cited chunk) _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md` — Screens)_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-tooltip/specs.md",
-        "requirements": "specs/cash-operations-user-tooltip/requirements.md",
-        "tasks": "specs/cash-operations-user-tooltip/tasks.md",
-        "prompt": "specs/cash-operations-user-tooltip/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11645,
-          "title": "As a cash operations user, I want a tooltip on denomination chart bars so that I can read exact dollar values per denomination and the bar total",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11646,
-      "taskId": "FEATURE-11646",
-      "title": "As a cash operations user, I want a Device Type selector on the Current Device Inventory page so that I can focus on ATMs, TCRs or both at every drill level",
-      "slug": "cash-operations-user-device-f-11646",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Open question source OQ-016: whether the Current Device Inventory summary cards follow the Device Type filter is unresolved in the guidance. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Current Device Inventory; `cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-device-f-11646/specs.md",
-        "requirements": "specs/cash-operations-user-device-f-11646/requirements.md",
-        "tasks": "specs/cash-operations-user-device-f-11646/tasks.md",
-        "prompt": "specs/cash-operations-user-device-f-11646/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11647,
-      "taskId": "FEATURE-11647",
-      "title": "As a cash operations user, I want Coin Dispenser inventory rolled into its linked TCR so that I see one entry per TCR with its full cash position",
-      "slug": "cash-operations-user-coin",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Open question source OQ-016: whether the inventory summary cards (total devices, total cash) follow the Device Type filter is unresolved; relevant to how device counts exclude Coin Dispensers. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Current Device Inventory)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-coin/specs.md",
-        "requirements": "specs/cash-operations-user-coin/requirements.md",
-        "tasks": "specs/cash-operations-user-coin/tasks.md",
-        "prompt": "specs/cash-operations-user-coin/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11647,
-          "title": "As a cash operations user, I want Coin Dispenser inventory rolled into its linked TCR so that I see one entry per TCR with its full cash position",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11648,
-      "taskId": "FEATURE-11648",
-      "title": "As a cash operations user, I want to search the Current Device Inventory by name so that I can quickly find a region, branch or device",
-      "slug": "cash-operations-user-search",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/cash-operations-user-search/specs.md",
-        "requirements": "specs/cash-operations-user-search/requirements.md",
-        "tasks": "specs/cash-operations-user-search/tasks.md",
-        "prompt": "specs/cash-operations-user-search/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11648,
-          "title": "As a cash operations user, I want to search the Current Device Inventory by name so that I can quickly find a region, branch or device",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11676,
-      "taskId": "FEATURE-11676",
-      "title": "As an Admin, I want to open every analytics page in My institution and the Admin section without branch or site restriction so that I can oversee cash operations across the whole institution",
-      "slug": "admin-open-every-analytics",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: Whether the story actor labels analyst, service coordinator and cash operations user are distinct roles or labels for Admin/User is not stated (source OQ-012). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Actor wording used in user stories (source-backed))_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: How roles and assigned branches/sites are provisioned, and which host system provides serviced models, is unresolved (source OQ-002). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/admin-open-every-analytics/specs.md",
-        "requirements": "specs/admin-open-every-analytics/requirements.md",
-        "tasks": "specs/admin-open-every-analytics/tasks.md",
-        "prompt": "specs/admin-open-every-analytics/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11676,
-          "title": "As an Admin, I want to open every analytics page in My institution and the Admin section without branch or site restriction so that I can oversee cash operations across the whole institution",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11677,
-      "taskId": "FEATURE-11677",
-      "title": "As a User, I want to view all My institution analytics pages scoped to my assigned branches and sites so that I only see cash data for the locations I am responsible for",
-      "slug": "user-view-all-my",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Question: What is enterprise access, and how does it relate to a User's branch/site scope? _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Profile attributes (source-backed, REQ-CI-PROF-001))_",
-          "blocking": true
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: Routes for Settings and Profile are not stated (source OQ-004). _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/user-view-all-my/specs.md",
-        "requirements": "specs/user-view-all-my/requirements.md",
-        "tasks": "specs/user-view-all-my/tasks.md",
-        "prompt": "specs/user-view-all-my/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11677,
-          "title": "As a User, I want to view all My institution analytics pages scoped to my assigned branches and sites so that I only see cash data for the locations I am responsible for",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11678,
-      "taskId": "FEATURE-11678",
-      "title": "As an Admin, I want every Settings change checked against my Admin role and recorded with my identity so that configuration changes are authorised and traceable",
-      "slug": "admin-every-settings-change",
-      "state": "planned",
-      "status": "not-started",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. Question: The source does not address audit logging; the audit record content, storage and retention for Settings changes are undefined in the source. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/scope-and-boundaries.md` — Boundaries not defined by the source)_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/admin-every-settings-change/specs.md",
-        "requirements": "specs/admin-every-settings-change/requirements.md",
-        "tasks": "specs/admin-every-settings-change/tasks.md",
-        "prompt": "specs/admin-every-settings-change/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11679,
-      "taskId": "FEATURE-11679",
-      "title": "As an Admin, I want roles and branch or site access to be held and managed in Cash Intelligence so that access is controlled consistently regardless of the sign-in provider's role claims",
-      "slug": "admin-roles-branch-or",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. Question: How roles and assigned branches/sites are provisioned and which host system provides serviced device models is still open. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions; `cash-intelligence-golden-repo/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
-          "blocking": false
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: What is 'enterprise access' on the Profile page and how does it relate to the Admin role? The bootstrap user administrator acceptance says such a user cannot change enterprise access, so the term is relied on but not defined in the guidance. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Profile attributes (source-backed, REQ-CI-PROF-001))_",
-          "blocking": true
-        },
-        {
-          "id": "oq-3",
-          "text": "OQ-003. Question: Does Cash Intelligence own user-administration screens in R1, or does the host system (source OQ-002)? _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": false
-        },
-        {
-          "id": "oq-4",
-          "text": "OQ-004. Conflict: source OQ-023 states no requirement row asks for user-administration operations and that the architecture's GET /users and PUT /users/{userId}/access have no matching requirement, while the architecture assigns those operations to ROLE-001, -002, -004. This backlog's acceptance requires roles and branch or site access to be managed in Cash Intelligence, so the backlog wins. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions; `cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
-          "blocking": false
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/admin-roles-branch-or/specs.md",
-        "requirements": "specs/admin-roles-branch-or/requirements.md",
-        "tasks": "specs/admin-roles-branch-or/tasks.md",
-        "prompt": "specs/admin-roles-branch-or/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11687,
-      "taskId": "FEATURE-11687",
-      "title": "As a signed-in user, I want to see my initials avatar, name and role chip at the top of my Profile page so that I can confirm which account I am using",
-      "slug": "signed-in-user-see",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: The backlog acceptance says the profile record is found by session email that differs from stored email only by letter case, while the OpenAPI contract states the profile is looked up by the session's KBOP user id, not by email, since email is an attribute and never a key. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Profile; `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md` — REQ-CI-PROF-001 — Profile - View Own Account Details; `cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 0,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/signed-in-user-see/specs.md",
-        "requirements": "specs/signed-in-user-see/requirements.md",
-        "tasks": "specs/signed-in-user-see/tasks.md",
-        "prompt": "specs/signed-in-user-see/prompt.md"
-      },
-      "userStories": []
-    },
-    {
-      "id": 11688,
-      "taskId": "FEATURE-11688",
-      "title": "As a signed-in user, I want to view my Email, Phone and Role as read-only fields on my Profile page so that I can check my account details without changing them",
-      "slug": "signed-in-user-view",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. [BLOCKING] Conflict: REQ-CI-PROF-001 says the page looks up the current user by signed-in email (case-insensitive); the profile API contract says the lookup is by the session's KBOP user id, not by email. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md` — REQ-CI-PROF-001 — Profile - View Own Account Details; `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Profile)_",
-          "blocking": true
-        }
-      ],
-      "storyCount": 1,
-      "totalStoryPoints": 0,
-      "files": {
-        "specs": "specs/signed-in-user-view/specs.md",
-        "requirements": "specs/signed-in-user-view/requirements.md",
-        "tasks": "specs/signed-in-user-view/tasks.md",
-        "prompt": "specs/signed-in-user-view/prompt.md"
-      },
-      "userStories": [
-        {
-          "id": 11688,
-          "title": "As a signed-in user, I want to view my Email, Phone and Role as read-only fields on my Profile page so that I can check my account details without changing them",
-          "state": "New",
-          "storyPoints": null
-        }
-      ]
-    },
-    {
-      "id": 11689,
-      "taskId": "FEATURE-11689",
-      "title": "As a signed-in user, I want to see which branches and sites I have access to on my Profile page so that I understand the scope of data I can view",
-      "slug": "signed-in-user-see-f-11689",
-      "state": "planned",
-      "status": "needs-clarification",
-      "openQuestions": [
-        {
-          "id": "oq-1",
-          "text": "OQ-001. Conflict: Guidance on the existing /profile read and scope views describes access via assigned branches/sites or enterprise access, while the backlog story is the only source for how chips (including region labels) are rendered; no guidance chunk states the chip display format, so display is governed by the backlog story alone. _(Golden Repo: `cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…; `cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Profile)_",
-          "blocking": false
-        },
-        {
-          "id": "oq-2",
-          "text": "OQ-002. [BLOCKING] Question: What is 'enterprise access' on the Profile page, and how does it relate to the Admin role? (source OQ-007) _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md` — Profile attributes (source-backed, REQ-CI-PROF-001); `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
-          "blocking": true
-        },
-        {
-          "id": "oq-3",
-          "text": "OQ-003. [BLOCKING] Question: Open question source OQ-002: how roles and assigned branches/sites are provisioned is not stated. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-003. [BLOCKING] Question: Technology stack, hosting, data sources and ingestion are not stated, so the verification status of these dependencies cannot be derived from the requirements alone. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-4",
-          "text": "OQ-004. [BLOCKING] Question: Open question source OQ-027: whether a Service Provider may open Profile. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "text": "OQ-004. [BLOCKING] Question: Whether Cash Intelligence or the host owns user administration is open, affecting identity and access dependency status. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
           "blocking": true
         },
         {
           "id": "oq-5",
-          "text": "OQ-005. [BLOCKING] Conflict: Requirement REQ-CI-PROF-001 looks up the profile by signed-in email, while the architecture API looks up GET /profile by the session's KBOP user id, not by email. _(Golden Repo: `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions; `cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md` — REQ-CI-PROF-001 — Profile - View Own Account Details; `cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
+          "text": "OQ-005. [BLOCKING] Question: The host system that provides a Service Provider's serviced device models is not identified (source OQ-002); this is an unverified Cash Intelligence dependency. _(Golden Repo: `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — External Touchpoints Stated in Source)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-6",
+          "text": "OQ-006. [BLOCKING] Question: The sources of device, transaction, order and error data are not stated in the source (source OQ-006); the dependency is assumed, not verified. _(Golden Repo: `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — External Touchpoints Stated in Source)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-7",
+          "text": "OQ-007. Question: The map provider and the source of branch geocoordinates are not stated, so the geographic map dependency is unverified. _(Golden Repo: `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — External Touchpoints Stated in Source)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-8",
+          "text": "OQ-008. [BLOCKING] Question: Design guidance leaves open the serviced device models (Q2), the Contract 16 claim timeline (Q1), the iQ feed agreement (Q3), ATM transaction counts (Q4), the email sender (Q13, Q35b), the alert time zone (Q42) and the geocoding service; these integrations remain unconfirmed. _(Golden Repo: `projects/branch-automation-cash-intelligence/03-design-architecture/external-touchpoints.md` — Architecture for each touchpoint)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-9",
+          "text": "OQ-009. Question: Open question named in GR-001: > **Open questions of the approved architecture (DEC-006, DEC-013).** Generated output carries these forward and never > answers them. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — Cash Intelligence architecture — 16. Open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-10",
+          "text": "OQ-010. Question: Open question named in GR-024: The route from the KBOP shell to ci-service is an open question, an unverified integration dependency. _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — bound from the token, not an operation parameter (§16 Q64))_",
+          "blocking": false
+        },
+        {
+          "id": "oq-11",
+          "text": "OQ-011. Question: Open question named in GR-026: What depends on the shell or on Crossroads is kept to four seams (below), each tied to an open question, so their answers change the base URL and the session hand-off, not the endpoints. _(Golden Repo: `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-12",
+          "text": "OQ-012. Question: Open question named in GR-028: The access-token audience is an open question, an unverified identity dependency. _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Live updates)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/unsupported-completeness-or-production/specs.md",
+        "requirements": "specs/unsupported-completeness-or-production/requirements.md",
+        "tasks": "specs/unsupported-completeness-or-production/tasks.md",
+        "prompt": "specs/unsupported-completeness-or-production/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430590,
+      "taskId": "FEATURE-430590",
+      "title": "Enforce fail-closed, role- and scope-restricted access control for Admin, User and Service Provider across pages, APIs, exports, jobs, configuration and writes",
+      "slug": "enforce-fail-closed-role",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Open architecture question: the source of serviced device models and how service providers are modelled (Q2), and the KBOP claim timeline (Q1), remain open. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Provider scope is by device model in the requirement but per device in the Link data; this is unsettled. _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: source OQ-002 is open: the source of a Service Provider's serviced device models and the provisioning of roles and assigned branches/sites are unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. [BLOCKING] Question: source OQ-005 is open: no non-functional requirements (security beyond RBAC, audit logging, etc.) are stated in the source. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-5",
+          "text": "OQ-005. [BLOCKING] Question: Source uses two names for the same Service Provider-accessible pages (source OQ-003 in the guidance repo); confirm canonical page names for access-control enforcement. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/req-roles-and-access-control.md` — Requirements — Roles & Access Control)_",
           "blocking": true
         }
       ],
       "storyCount": 0,
       "totalStoryPoints": 0,
       "files": {
-        "specs": "specs/signed-in-user-see-f-11689/specs.md",
-        "requirements": "specs/signed-in-user-see-f-11689/requirements.md",
-        "tasks": "specs/signed-in-user-see-f-11689/tasks.md",
-        "prompt": "specs/signed-in-user-see-f-11689/prompt.md"
+        "specs": "specs/enforce-fail-closed-role/specs.md",
+        "requirements": "specs/enforce-fail-closed-role/requirements.md",
+        "tasks": "specs/enforce-fail-closed-role/tasks.md",
+        "prompt": "specs/enforce-fail-closed-role/prompt.md"
       },
       "userStories": []
     },
     {
-      "id": 11695,
-      "taskId": "FEATURE-11695",
-      "title": "As a cash operations user, I want a TCR with a linked Coin Dispenser to show '(+ coins)' after its device label so that I can tell at a glance that its figures include coin",
-      "slug": "cash-operations-user-tcr",
+      "id": 430940,
+      "taskId": "FEATURE-430940",
+      "title": "As a platform operator, I want Cash Intelligence to ingest source data from Cash Optimizer/EJ and iQ so that every page is built on current, trustworthy data",
+      "slug": "platform-operator-cash-intelligence",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Question: Open architecture question Q5: the freshness target per page is not defined, which bears on what 'current' data means for this feature. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Open dependency DEP-007: the iQ feed agreement (Kafka topic, key, deletes, reference tables; Q3) is not yet agreed, and contract tests against a development instance are open (Q51, Q53). _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Dependencies)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: Open dependency DEP-008: Link/S4 and Cash Optimizer schema-change notice, CO versions in the field, contract tests and the ATM bill-acceptor fill source (Q16) remain open. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Dependencies)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. (related page, does not block this feature) Question: The CO connector batch interface is proposed and not part of the approved baseline until approved by the architecture owner. _(Golden Repo: `products/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md` — 5.5 CO connector batch interface)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-5",
+          "text": "OQ-005. [BLOCKING] Question: Syncing the reference tables iQ lacks goes beyond the no-source-changes constraint and needs agreement from the Link/S4 and iQ teams; this is unresolved. _(Golden Repo: `products/cash-intelligence/architecture/architecture-overview.md` — 1. What CI is, in data terms)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/platform-operator-cash-intelligence/specs.md",
+        "requirements": "specs/platform-operator-cash-intelligence/requirements.md",
+        "tasks": "specs/platform-operator-cash-intelligence/tasks.md",
+        "prompt": "specs/platform-operator-cash-intelligence/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430941,
+      "taskId": "FEATURE-430941",
+      "title": "As a user, I want to see cash and device data scoped to my region, branch or device so that I only see what I am entitled to",
+      "slug": "user-see-cash-device",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Scope design, staff-access rule and KBOP identity mapping need Kinective Legal review before go-live. _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/user-see-cash-device/specs.md",
+        "requirements": "specs/user-see-cash-device/requirements.md",
+        "tasks": "specs/user-see-cash-device/tasks.md",
+        "prompt": "specs/user-see-cash-device/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430942,
+      "taskId": "FEATURE-430942",
+      "title": "As a cash manager, I want to review historical end-of-day balances and replenishment so that I can understand cash movement over time",
+      "slug": "cash-manager-review-historical",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: source OQ-001: CSV export filename convention (client name) is unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-review-historical/specs.md",
+        "requirements": "specs/cash-manager-review-historical/requirements.md",
+        "tasks": "specs/cash-manager-review-historical/tasks.md",
+        "prompt": "specs/cash-manager-review-historical/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430942,
+          "title": "As a cash manager, I want to review historical end-of-day balances and replenishment so that I can understand cash movement over time",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430943,
+      "taskId": "FEATURE-430943",
+      "title": "As an analyst, I want to analyse ATM usage and overstock so that I can spot hotspots, outliers and excess cash",
+      "slug": "analyst-analyse-atm-usage",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Open question: whether the overstock_lookback_days setting or the page period drives the overstock flag (architecture Q40). _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Overstock Analysis)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Device scope of the usage widget (non-coin-dispenser devices) differs from the ATM Usage page (ATM devices only); recorded as source OQ-003 in guidance. _(Golden Repo: `products/cash-intelligence/domain/page-and-widget-catalog.md` — Overview widgets (seven, per REQ-CI-DASH-001/-002))_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: source OQ-025: whether overstock flagging uses the page's period or the configurable 90-day lookback is unresolved in the guidance. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. [BLOCKING] Question: source OQ-001: CSV export file naming (client name versus placeholder) is unresolved, which affects the ATM usage transactions export. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/analyst-analyse-atm-usage/specs.md",
+        "requirements": "specs/analyst-analyse-atm-usage/requirements.md",
+        "tasks": "specs/analyst-analyse-atm-usage/tasks.md",
+        "prompt": "specs/analyst-analyse-atm-usage/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430943,
+          "title": "As an analyst, I want to analyse ATM usage and overstock so that I can spot hotspots, outliers and excess cash",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430944,
+      "taskId": "FEATURE-430944",
+      "title": "As an operations user, I want to see TCR/TCD device health and branch cash positioning so that I can act on downtime and cash imbalances",
+      "slug": "operations-user-see-tcr",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. (related page, does not block this feature) Question: Freshness target per page and performance/availability targets are open (architecture Q5). _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Whether TCR uptime is measured against business hours or wall-clock time, and the 97% cutoff, are recorded as an open question (§16 Q19). _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — TCR Usage Health)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/operations-user-see-tcr/specs.md",
+        "requirements": "specs/operations-user-see-tcr/requirements.md",
+        "tasks": "specs/operations-user-see-tcr/tasks.md",
+        "prompt": "specs/operations-user-see-tcr/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430944,
+          "title": "As an operations user, I want to see TCR/TCD device health and branch cash positioning so that I can act on downtime and cash imbalances",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430945,
+      "taskId": "FEATURE-430945",
+      "title": "As a signed-in user, I want to authenticate and select my tenant through the identity platform so that I reach only my institution's Cash Intelligence data",
+      "slug": "signed-in-user-authenticate",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: KBOP identity registration prerequisites, claims and partner sign-in (Q1, Q33) are an open dependency (DEP-006). _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Dependencies)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. Question: Open architecture question: how the KBOP App Launcher widget obtains a browser-side access token for audience https://kbop-api (§16 Q33). _(Golden Repo: `products/cash-intelligence/architecture/identity-and-access.md` — 5. Audit session creation and validation failures in audit.auditlog once the tenant is re…)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: The route from the KBOP shell to ci-service and the session/tenant hand-off seams depend on open questions (shell route §16 Q48; browser token §16 Q33); the base URL is a deployment setting, so the exact session hand-off is unresolved. _(Golden Repo: `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract; `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — bound from the token, not an operation parameter (§16 Q64))_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. Question: Open question named in GR-003: Token validation follows identity-and-access §11 steps 1–5; the token audience is open question Q48. _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Live updates)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-5",
+          "text": "OQ-005. Question: Open question named in GR-014: What depends on the shell or on Crossroads is kept to four seams (below), each tied to an open question, so their answers change the base URL and the session hand-off, not the endpoints. _(Golden Repo: `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/signed-in-user-authenticate/specs.md",
+        "requirements": "specs/signed-in-user-authenticate/requirements.md",
+        "tasks": "specs/signed-in-user-authenticate/tasks.md",
+        "prompt": "specs/signed-in-user-authenticate/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430946,
+      "taskId": "FEATURE-430946",
+      "title": "As a frontend developer, I want approved API and OpenAPI contracts for Cash Intelligence so that the user interface and services integrate against a stable interface",
+      "slug": "frontend-developer-approved-api",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Question: Token claim timeline (Q1) and service-provider modelling (Q2) remain open and affect the access-scoping contract. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. Question: The approved architecture's open questions (§16) must be carried forward unanswered, including how the micro-frontend's calls reach ci-service (Q48). _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — Cash Intelligence architecture — 16. Open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. Question: Open question named in GR-003: The OpenAPI contract declares a kbopBearer HTTP bearer JWT security scheme; the token audience is an open question (Q48). _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Live updates)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. Question: Open question named in GR-014: What depends on the shell or on Crossroads is kept to four seams (below), each tied to an open question, so their answers change the base URL and the session hand-off, not the endpoints. _(Golden Repo: `products/cash-intelligence/architecture/api-contract.md` — 2b. ci-service API contract)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/frontend-developer-approved-api/specs.md",
+        "requirements": "specs/frontend-developer-approved-api/requirements.md",
+        "tasks": "specs/frontend-developer-approved-api/tasks.md",
+        "prompt": "specs/frontend-developer-approved-api/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430947,
+      "taskId": "FEATURE-430947",
+      "title": "As an admin, I want to configure thresholds and receive alerts and exports so that Cash Intelligence reflects my institution's rules",
+      "slug": "admin-configure-thresholds-receive",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Question: Open question source OQ-010: alert email sender and the Crossroads ruling (Q13, Q35b) and which time zone is \"client local time\" (Q42) remain open. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Threshold maximum ranges for configuration fields are still open (§16 Q47). _(Golden Repo: `products/cash-intelligence/architecture/ci-service-api.openapi.yaml` — Live updates)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. [BLOCKING] Question: BR-08 alert email delivery wording is inconsistent (\"email that is recorded in the alert log and not sent\" versus alert sender emailing recipients) and refers to open points source OQ-030. _(Golden Repo: `projects/branch-automation-cash-intelligence/01-business-product/business-rules.md` — BR-08 Maintenance alerting (REQ-CI-TDH-006, REQ-CI-SET-002))_",
+          "blocking": true
+        },
+        {
+          "id": "oq-4",
+          "text": "OQ-004. [BLOCKING] Conflict: One documented default (rebalance_min_working_balance) is provisional with no source-backed value (source OQ-008), while the story requires documented defaults. _(Golden Repo: `products/cash-intelligence/data/configuration-and-rules.md` — 10.1 Scalar settings)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-5",
+          "text": "OQ-005. [BLOCKING] Conflict: BR-08 says each alert is recorded in the alert log and not sent, whereas the data-processing flow states the alert sender emails the rule's recipients. _(Golden Repo: `projects/branch-automation-cash-intelligence/01-business-product/business-rules.md` — BR-08 Maintenance alerting (REQ-CI-TDH-006, REQ-CI-SET-002); `products/cash-intelligence/data/data-processing-flow.md` — 2. In one transaction it opens an ops.breach row, points devicerulestate.openbreachid at…)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-6",
+          "text": "OQ-006. Conflict: The story's Settings screen lists the unscheduled order threshold default of 2 and unscheduled cost $350, while the Golden Repo requirement REQ-CI-SET-009 states the unscheduled cost slider ranges $0 to $1000 in steps of $25 ($350 is a multiple of $25, so no direct conflict on the default); the story says the Overstock dispense-exceeds count default 10, consistent with the 1-30 range. No contradiction found. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/req-settings.md` — REQ-CI-SET-009 — Configure - ATM Replenish History Thresholds)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/admin-configure-thresholds-receive/specs.md",
+        "requirements": "specs/admin-configure-thresholds-receive/requirements.md",
+        "tasks": "specs/admin-configure-thresholds-receive/tasks.md",
+        "prompt": "specs/admin-configure-thresholds-receive/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430948,
+      "taskId": "FEATURE-430948",
+      "title": "As a product owner, I want all 84 canonical requirements and their acceptance criteria delivered as the functional baseline so that nothing in the approved scope is dropped",
+      "slug": "product-owner-all-84",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Question: Open question named in GR-001: > **Open questions of the approved architecture (DEC-006, DEC-013).** Generated output carries these forward and never > answers them. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — Cash Intelligence architecture — 16. Open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. Question: Open question named in GR-002: This register holds the business open questions, assumptions and dependencies that the story requires to be tracked rather than silently omitted. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Introduction)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/product-owner-all-84/specs.md",
+        "requirements": "specs/product-owner-all-84/requirements.md",
+        "tasks": "specs/product-owner-all-84/tasks.md",
+        "prompt": "specs/product-owner-all-84/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430950,
+      "taskId": "FEATURE-430950",
+      "title": "As a cash manager, I want a current device inventory with cash and device summaries at region, branch and device level so that I can see where cash and devices stand right now",
+      "slug": "cash-manager-current-device",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Question: Freshness target for this inventory page is open (architecture Q5); no performance or availability target is stated. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: Roles and branch scope are held by CI in R1 because KBOP tokens carry no such claims; the claim timeline is open (Q1). _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — What the architecture says about the business open questions)_",
+          "blocking": true
+        },
+        {
+          "id": "oq-3",
+          "text": "OQ-003. Conflict: The feature asks for cash and device summaries at region, branch and device level, but the current inventory read model (cash.device_inventory_current and its line table) is kept per device only, so region and branch summaries must be aggregated; no chunk defines a region or branch inventory aggregate or the device-summary source. _(Golden Repo: `products/cash-intelligence/data/cash-facts.md` — 7.1 Current inventory (BAP-16, BAP-58))_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-current-device/specs.md",
+        "requirements": "specs/cash-manager-current-device/requirements.md",
+        "tasks": "specs/cash-manager-current-device/tasks.md",
+        "prompt": "specs/cash-manager-current-device/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430950,
+          "title": "As a cash manager, I want a current device inventory with cash and device summaries at region, branch and device level so that I can see where cash and devices stand right now",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430951,
+      "taskId": "FEATURE-430951",
+      "title": "As a cash manager, I want denomination charts with tooltips for the current inventory so that I can see how cash is split by denomination",
+      "slug": "cash-manager-denomination-charts",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-denomination-charts/specs.md",
+        "requirements": "specs/cash-manager-denomination-charts/requirements.md",
+        "tasks": "specs/cash-manager-denomination-charts/tasks.md",
+        "prompt": "specs/cash-manager-denomination-charts/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430952,
+      "taskId": "FEATURE-430952",
+      "title": "As an operations user, I want to filter and search the current device inventory so that I can quickly find the devices I need to act on",
+      "slug": "operations-user-filter-search",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/operations-user-filter-search/specs.md",
+        "requirements": "specs/operations-user-filter-search/requirements.md",
+        "tasks": "specs/operations-user-filter-search/tasks.md",
+        "prompt": "specs/operations-user-filter-search/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430953,
+      "taskId": "FEATURE-430953",
+      "title": "As a cash manager, I want linked coin dispensers shown together with their parent devices so that I see the complete cash position of a device",
+      "slug": "cash-manager-linked-coin",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-linked-coin/specs.md",
+        "requirements": "specs/cash-manager-linked-coin/requirements.md",
+        "tasks": "specs/cash-manager-linked-coin/tasks.md",
+        "prompt": "specs/cash-manager-linked-coin/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430954,
+      "taskId": "FEATURE-430954",
+      "title": "As a cash manager, I want to review genuine historical end-of-day inventory trends and details for a selected date range so that I can understand how cash and devices stood at each close of business",
+      "slug": "cash-manager-review-genuine",
       "state": "planned",
       "status": "not-started",
       "openQuestions": [],
       "storyCount": 1,
       "totalStoryPoints": 0,
       "files": {
-        "specs": "specs/cash-operations-user-tcr/specs.md",
-        "requirements": "specs/cash-operations-user-tcr/requirements.md",
-        "tasks": "specs/cash-operations-user-tcr/tasks.md",
-        "prompt": "specs/cash-operations-user-tcr/prompt.md"
+        "specs": "specs/cash-manager-review-genuine/specs.md",
+        "requirements": "specs/cash-manager-review-genuine/requirements.md",
+        "tasks": "specs/cash-manager-review-genuine/tasks.md",
+        "prompt": "specs/cash-manager-review-genuine/prompt.md"
       },
       "userStories": [
         {
-          "id": 11695,
-          "title": "As a cash operations user, I want a TCR with a linked Coin Dispenser to show '(+ coins)' after its device label so that I can tell at a glance that its figures include coin",
+          "id": 430954,
+          "title": "As a cash manager, I want to review genuine historical end-of-day inventory trends and details for a selected date range so that I can understand how cash and devices stood at each close of business",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430955,
+      "taskId": "FEATURE-430955",
+      "title": "As a cash manager, I want a denomination breakdown of historical end-of-day inventory so that I can see how cash was split by denomination on each date",
+      "slug": "cash-manager-denomination-breakdown",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Conflict: The delivered cash-facts chunk describes only the current inventory tables (cash.device_inventory_current and cash.device_inventory_current_line, basis live | last_eod). A per-date denomination breakdown of historical end-of-day inventory needs dated denomination-level history, which this chunk does not show; the history source is unconfirmed. _(Golden Repo: `products/cash-intelligence/data/cash-facts.md` — 7.1 Current inventory (BAP-16, BAP-58))_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. Conflict: Backlog story ASTRA-5798 states a denomination breakdown 'for each date at the current scope level', while guidance (REQ-CI-HEOD-005) states the denomination table is shown only at the device level. The backlog wins; the exact scope levels (region/branch/device) for the table are an open question. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md` — REQ-CI-HEOD-005 — Historic EOD Inventory - Denomination Breakdown Table)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 0,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-denomination-breakdown/specs.md",
+        "requirements": "specs/cash-manager-denomination-breakdown/requirements.md",
+        "tasks": "specs/cash-manager-denomination-breakdown/tasks.md",
+        "prompt": "specs/cash-manager-denomination-breakdown/prompt.md"
+      },
+      "userStories": []
+    },
+    {
+      "id": 430956,
+      "taskId": "FEATURE-430956",
+      "title": "As an operations user, I want to filter and search historical end-of-day inventory so that I can focus on the devices and locations I need to review",
+      "slug": "operations-user-filter-search-f-430956",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. [BLOCKING] Conflict: The story's key functionality does not name a period preset set; the Golden Repo requirement REQ-CI-HEOD-003 gives 7/14/30/60/90 days (default 30) while the design prompt (Command 1/6) describes presets 30/60/90/120/180 (default 90) for the shared date-range picker. Which preset set applies to Historic EOD is unresolved. _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Introduction; `projects/branch-automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md` — REQ-CI-HEOD-003 — Historic EOD Inventory - Select Date Range)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/operations-user-filter-search-f-430956/specs.md",
+        "requirements": "specs/operations-user-filter-search-f-430956/requirements.md",
+        "tasks": "specs/operations-user-filter-search-f-430956/tasks.md",
+        "prompt": "specs/operations-user-filter-search-f-430956/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430956,
+          "title": "As an operations user, I want to filter and search historical end-of-day inventory so that I can focus on the devices and locations I need to review",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430957,
+      "taskId": "FEATURE-430957",
+      "title": "As a cash manager, I want to export historical end-of-day data as CSV and a printable report so that I can analyse and audit it outside the application",
+      "slug": "cash-manager-export-historical",
+      "state": "planned",
+      "status": "needs-clarification",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. (related page, does not block this feature) Question: The architecture open-questions register must be carried forward by generated output without being answered; the export mechanism is not resolved by it. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — Cash Intelligence architecture — 16. Open questions)_",
+          "blocking": false
+        },
+        {
+          "id": "oq-2",
+          "text": "OQ-002. [BLOCKING] Question: source OQ-001: Is \"Meridian Bank\" a sample/placeholder client name, and should export filenames use the signed-in institution's name? _(Golden Repo: `projects/branch-automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md` — Open questions)_",
+          "blocking": true
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-export-historical/specs.md",
+        "requirements": "specs/cash-manager-export-historical/requirements.md",
+        "tasks": "specs/cash-manager-export-historical/tasks.md",
+        "prompt": "specs/cash-manager-export-historical/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430957,
+          "title": "As a cash manager, I want to export historical end-of-day data as CSV and a printable report so that I can analyse and audit it outside the application",
+          "state": "New",
+          "storyPoints": null
+        }
+      ]
+    },
+    {
+      "id": 430958,
+      "taskId": "FEATURE-430958",
+      "title": "As a cash manager, I want to scope the ATM cash replenish history by region, branch or device and choose a date range so that I can focus on the ATMs and period I am responsible for",
+      "slug": "cash-manager-scope-atm",
+      "state": "planned",
+      "status": "not-started",
+      "openQuestions": [
+        {
+          "id": "oq-1",
+          "text": "OQ-001. Question: Open question named in GR-002: > **Open questions of the approved architecture (DEC-006, DEC-013).** Generated output carries these forward and never > answers them. _(Golden Repo: `products/cash-intelligence/architecture/open-questions.md` — Cash Intelligence architecture — 16. Open questions)_",
+          "blocking": false
+        }
+      ],
+      "storyCount": 1,
+      "totalStoryPoints": 0,
+      "files": {
+        "specs": "specs/cash-manager-scope-atm/specs.md",
+        "requirements": "specs/cash-manager-scope-atm/requirements.md",
+        "tasks": "specs/cash-manager-scope-atm/tasks.md",
+        "prompt": "specs/cash-manager-scope-atm/prompt.md"
+      },
+      "userStories": [
+        {
+          "id": 430958,
+          "title": "As a cash manager, I want to scope the ATM cash replenish history by region, branch or device and choose a date range so that I can focus on the ATMs and period I am responsible for",
           "state": "New",
           "storyPoints": null
         }
